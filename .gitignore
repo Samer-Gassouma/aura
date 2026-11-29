@@ -13,6 +13,7 @@ htmlcov/
 # Reports produced by the pipeline (keep fixtures under tests/)
 reports/
 *.log
+!docs/evidence/*.log
 
 # OS / editors
 .DS_Store

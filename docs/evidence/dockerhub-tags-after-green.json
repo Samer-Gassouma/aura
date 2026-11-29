@@ -1,0 +1,20 @@
+{
+  "count": 3,
+  "tags": [
+    {
+      "name": "latest",
+      "last_updated": "2026-11-29T13:43:52.605157Z",
+      "full_size": 50363532
+    },
+    {
+      "name": "2",
+      "last_updated": "2026-11-29T13:43:50.037933Z",
+      "full_size": 50363532
+    },
+    {
+      "name": "1",
+      "last_updated": "2026-11-29T13:43:48.610905Z",
+      "full_size": 50363522
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "score": 97.32,
+  "parts": {
+    "tests": 100.0,
+    "coverage": 89.27,
+    "image_size": 100.0,
+    "vulns": 100.0
+  },
+  "inputs": {
+    "tests_total": 30,
+    "tests_passed": 30,
+    "coverage": 89.27,
+    "image_size_bytes": 138536154,
+    "vulns": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "unknown": 0
+    }
+  },
+  "gate": "first_deploy"
+}

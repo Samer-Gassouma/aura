@@ -1,0 +1,1156 @@
+[2026-11-29T13:42:53.534Z] Branch indexing
+[2026-11-29T13:42:53.550Z]  > git rev-parse --resolve-git-dir /var/jenkins_home/caches/git-2d93ab5564c1ca24d29d6e84e436c272/.git # timeout=10
+[2026-11-29T13:42:53.554Z] Setting origin to https://github.com/Samer-Gassouma/aura.git
+[2026-11-29T13:42:53.554Z]  > git config remote.origin.url https://github.com/Samer-Gassouma/aura.git # timeout=10
+[2026-11-29T13:42:53.557Z] Fetching origin...
+[2026-11-29T13:42:53.557Z] Fetching upstream changes from origin
+[2026-11-29T13:42:53.558Z]  > git --version # timeout=10
+[2026-11-29T13:42:53.560Z]  > git --version # 'git version 2.47.3'
+[2026-11-29T13:42:53.560Z]  > git config --get remote.origin.url # timeout=10
+[2026-11-29T13:42:53.563Z]  > git fetch --no-tags --force --progress -- origin +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-11-29T13:42:55.817Z] Seen branch in repository origin/main
+[2026-11-29T13:42:55.818Z] Seen 1 remote branch
+[2026-11-29T13:42:57.593Z] Obtained Jenkinsfile from d337537af19ab0d5af4f8ce166b6d1aac64a0935
+[2026-11-29T13:42:58.839Z] [Pipeline] Start of Pipeline
+[2026-11-29T13:42:59.863Z] [Pipeline] node
+[2026-11-29T13:43:00.215Z] Running on docker-agent in /home/jenkins/agent/workspace/aura_main
+[2026-11-29T13:43:00.239Z] [Pipeline] {
+[2026-11-29T13:43:00.281Z] [Pipeline] stage
+[2026-11-29T13:43:00.285Z] [Pipeline] { (Declarative: Checkout SCM)
+[2026-11-29T13:43:00.317Z] [Pipeline] checkout
+[2026-11-29T13:43:00.341Z] The recommended git tool is: git
+[2026-11-29T13:43:00.816Z] No credentials specified
+[2026-11-29T13:43:00.821Z] Cloning the remote Git repository
+[2026-11-29T13:43:00.823Z] Cloning with configured refspecs honoured and without tags
+[2026-11-29T13:43:00.860Z] Cloning repository https://github.com/Samer-Gassouma/aura.git
+[2026-11-29T13:43:00.956Z]  > git init /home/jenkins/agent/workspace/aura_main # timeout=10
+[2026-11-29T13:43:00.993Z] Fetching upstream changes from https://github.com/Samer-Gassouma/aura.git
+[2026-11-29T13:43:00.993Z]  > git --version # timeout=10
+[2026-11-29T13:43:00.999Z]  > git --version # 'git version 2.47.3'
+[2026-11-29T13:43:00.999Z]  > git fetch --no-tags --force --progress -- https://github.com/Samer-Gassouma/aura.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-11-29T13:43:05.593Z] Avoid second fetch
+[2026-11-29T13:43:05.596Z] Checking out Revision d337537af19ab0d5af4f8ce166b6d1aac64a0935 (main)
+[2026-11-29T13:43:05.194Z]  > git config remote.origin.url https://github.com/Samer-Gassouma/aura.git # timeout=10
+[2026-11-29T13:43:05.197Z]  > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-11-29T13:43:05.601Z]  > git config core.sparsecheckout # timeout=10
+[2026-11-29T13:43:05.606Z]  > git checkout -f d337537af19ab0d5af4f8ce166b6d1aac64a0935 # timeout=10
+[2026-11-29T13:43:08.769Z] Commit message: "fix: bake Jenkins JCasC and monitoring configs into images"
+[2026-11-29T13:43:08.771Z] First time build. Skipping changelog.
+[2026-11-29T13:43:08.802Z] [Pipeline] }
+[2026-11-29T13:43:08.818Z] [Pipeline] // stage
+[2026-11-29T13:43:08.844Z] [Pipeline] withEnv
+[2026-11-29T13:43:08.847Z] [Pipeline] {
+[2026-11-29T13:43:08.895Z] [Pipeline] withEnv
+[2026-11-29T13:43:08.897Z] [Pipeline] {
+[2026-11-29T13:43:08.910Z] [Pipeline] timestamps
+[2026-11-29T13:43:08.911Z] The timestamps step is unnecessary when timestamps are enabled for all Pipeline builds.
+[2026-11-29T13:43:08.912Z] [Pipeline] {
+[2026-11-29T13:43:08.927Z] [Pipeline] ansiColor
+[2026-11-29T13:43:08.929Z] [Pipeline] {
+[2026-11-29T13:43:08.932Z] 
+[2026-11-29T13:43:08.948Z] [Pipeline] timeout
+[2026-11-29T13:43:08.949Z] Timeout set to expire in 45 min
+[2026-11-29T13:43:08.952Z] [Pipeline] {
+[2026-11-29T13:43:08.975Z] [Pipeline] stage
+[2026-11-29T13:43:08.976Z] [Pipeline] { (Checkout)
+[2026-11-29T13:43:09.025Z] [Pipeline] checkout
+[2026-11-29T13:43:09.030Z] The recommended git tool is: git
+[2026-11-29T13:43:09.033Z] No credentials specified
+[2026-11-29T13:43:09.038Z] Fetching changes from the remote Git repository
+[2026-11-29T13:43:09.048Z] Fetching without tags
+[2026-11-29T13:43:09.035Z]  > git rev-parse --resolve-git-dir /home/jenkins/agent/workspace/aura_main/.git # timeout=10
+[2026-11-29T13:43:09.044Z]  > git config remote.origin.url https://github.com/Samer-Gassouma/aura.git # timeout=10
+[2026-11-29T13:43:09.053Z] Fetching upstream changes from https://github.com/Samer-Gassouma/aura.git
+[2026-11-29T13:43:09.053Z]  > git --version # timeout=10
+[2026-11-29T13:43:09.056Z]  > git --version # 'git version 2.47.3'
+[2026-11-29T13:43:09.056Z]  > git fetch --no-tags --force --progress -- https://github.com/Samer-Gassouma/aura.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-11-29T13:43:10.841Z] Checking out Revision d337537af19ab0d5af4f8ce166b6d1aac64a0935 (main)
+[2026-11-29T13:43:10.888Z] Commit message: "fix: bake Jenkins JCasC and monitoring configs into images"
+[2026-11-29T13:43:10.899Z] [Pipeline] sh
+[2026-11-29T13:43:10.843Z]  > git config core.sparsecheckout # timeout=10
+[2026-11-29T13:43:10.846Z]  > git checkout -f d337537af19ab0d5af4f8ce166b6d1aac64a0935 # timeout=10
+[2026-11-29T13:43:11.251Z] + mkdir -p reports scores
+[2026-11-29T13:43:11.262Z] [Pipeline] sh
+[2026-11-29T13:43:11.530Z] + git rev-parse --short HEAD
+[2026-11-29T13:43:11.531Z] + tee reports/revision.txt
+[2026-11-29T13:43:11.531Z] d337537
+[2026-11-29T13:43:11.539Z] [Pipeline] script
+[2026-11-29T13:43:11.556Z] [Pipeline] {
+[2026-11-29T13:43:11.569Z] [Pipeline] fileExists
+[2026-11-29T13:43:11.604Z] [Pipeline] copyArtifacts
+[2026-11-29T13:43:11.615Z] Unable to find a build for artifact copy from: aura/main
+[2026-11-29T13:43:11.622Z] [Pipeline] fileExists
+[2026-11-29T13:43:11.636Z] [Pipeline] copyArtifacts
+[2026-11-29T13:43:11.663Z] [Pipeline] echo
+[2026-11-29T13:43:11.664Z] No artifact from aura: Unable to find project for artifact copy: aura
+[2026-11-29T13:43:11.664Z] This may be due to incorrect project name or permission settings; see help for project name in job configuration.
+[2026-11-29T13:43:11.665Z] [Pipeline] }
+[2026-11-29T13:43:11.676Z] [Pipeline] // script
+[2026-11-29T13:43:11.684Z] [Pipeline] }
+[2026-11-29T13:43:11.694Z] [Pipeline] // stage
+[2026-11-29T13:43:11.701Z] [Pipeline] stage
+[2026-11-29T13:43:11.702Z] [Pipeline] { (Build & test)
+[2026-11-29T13:43:11.721Z] [Pipeline] sh
+[2026-11-29T13:43:11.991Z] + set -euo pipefail
+[2026-11-29T13:43:11.992Z] + python3 -m venv .venv
+[2026-11-29T13:43:13.885Z] + . .venv/bin/activate
+[2026-11-29T13:43:13.885Z] + deactivate nondestructive
+[2026-11-29T13:43:13.885Z] + [ -n  ]
+[2026-11-29T13:43:13.885Z] + [ -n  ]
+[2026-11-29T13:43:13.885Z] + hash -r
+[2026-11-29T13:43:13.885Z] + [ -n  ]
+[2026-11-29T13:43:13.885Z] + unset VIRTUAL_ENV
+[2026-11-29T13:43:13.885Z] + unset VIRTUAL_ENV_PROMPT
+[2026-11-29T13:43:13.885Z] + [ ! nondestructive = nondestructive ]
+[2026-11-29T13:43:13.885Z] + uname
+[2026-11-29T13:43:13.885Z] + export VIRTUAL_ENV=/home/jenkins/agent/workspace/aura_main/.venv
+[2026-11-29T13:43:13.885Z] + _OLD_VIRTUAL_PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:43:13.885Z] + PATH=/home/jenkins/agent/workspace/aura_main/.venv/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:43:13.885Z] + export PATH
+[2026-11-29T13:43:13.885Z] + VIRTUAL_ENV_PROMPT=.venv
+[2026-11-29T13:43:13.885Z] + export VIRTUAL_ENV_PROMPT
+[2026-11-29T13:43:13.886Z] + [ -n  ]
+[2026-11-29T13:43:13.886Z] + [ -z  ]
+[2026-11-29T13:43:13.886Z] + _OLD_VIRTUAL_PS1=$ 
+[2026-11-29T13:43:13.886Z] + PS1=(.venv) $ 
+[2026-11-29T13:43:13.886Z] + export PS1
+[2026-11-29T13:43:13.886Z] + hash -r
+[2026-11-29T13:43:13.886Z] + pip install -U pip
+[2026-11-29T13:43:13.886Z] Requirement already satisfied: pip in ./.venv/lib/python3.13/site-packages (25.1.1)
+[2026-11-29T13:43:13.886Z] Collecting pip
+[2026-11-29T13:43:14.143Z]   Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+[2026-11-29T13:43:14.143Z] Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+[2026-11-29T13:43:14.143Z]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 85.0 MB/s eta 0:00:00
+[2026-11-29T13:43:14.143Z] Installing collected packages: pip
+[2026-11-29T13:43:14.143Z]   Attempting uninstall: pip
+[2026-11-29T13:43:14.143Z]     Found existing installation: pip 25.1.1
+[2026-11-29T13:43:14.143Z]     Uninstalling pip-25.1.1:
+[2026-11-29T13:43:14.143Z]       Successfully uninstalled pip-25.1.1
+[2026-11-29T13:43:14.707Z] Successfully installed pip-26.3
+[2026-11-29T13:43:14.964Z] + pip install -r requirements-dev.txt
+[2026-11-29T13:43:15.223Z] Collecting fastapi==0.119.1 (from -r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 1))
+[2026-11-29T13:43:15.223Z]   Downloading fastapi-0.119.1-py3-none-any.whl.metadata (28 kB)
+[2026-11-29T13:43:15.223Z] Collecting uvicorn==0.38.0 (from -r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 2))
+[2026-11-29T13:43:15.223Z]   Downloading uvicorn-0.38.0-py3-none-any.whl.metadata (6.8 kB)
+[2026-11-29T13:43:15.480Z] Collecting pydantic==2.12.5 (from -r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:43:15.480Z]   Downloading pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+[2026-11-29T13:43:15.480Z] Collecting pytest==9.0.1 (from -r requirements-dev.txt (line 2))
+[2026-11-29T13:43:15.480Z]   Downloading pytest-9.0.1-py3-none-any.whl.metadata (7.6 kB)
+[2026-11-29T13:43:15.480Z] Collecting pytest-cov==7.0.0 (from -r requirements-dev.txt (line 3))
+[2026-11-29T13:43:15.480Z]   Downloading pytest_cov-7.0.0-py3-none-any.whl.metadata (31 kB)
+[2026-11-29T13:43:15.480Z] Collecting httpx==0.28.1 (from -r requirements-dev.txt (line 4))
+[2026-11-29T13:43:15.480Z]   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+[2026-11-29T13:43:15.480Z] Collecting PyYAML==6.0.3 (from -r requirements-dev.txt (line 5))
+[2026-11-29T13:43:15.480Z]   Downloading pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+[2026-11-29T13:43:15.480Z] Collecting starlette<0.49.0,>=0.40.0 (from fastapi==0.119.1->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 1))
+[2026-11-29T13:43:15.480Z]   Downloading starlette-0.48.0-py3-none-any.whl.metadata (6.3 kB)
+[2026-11-29T13:43:15.480Z] Collecting typing-extensions>=4.8.0 (from fastapi==0.119.1->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 1))
+[2026-11-29T13:43:15.480Z]   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[2026-11-29T13:43:15.480Z] Collecting annotated-types>=0.6.0 (from pydantic==2.12.5->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:43:15.739Z]   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+[2026-11-29T13:43:15.997Z] Collecting pydantic-core==2.41.5 (from pydantic==2.12.5->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:43:15.997Z]   Downloading pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+[2026-11-29T13:43:15.997Z] Collecting typing-inspection>=0.4.2 (from pydantic==2.12.5->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:43:15.997Z]   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:43:16.255Z] Collecting click>=7.0 (from uvicorn==0.38.0->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 2))
+[2026-11-29T13:43:16.255Z]   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:43:16.255Z] Collecting h11>=0.8 (from uvicorn==0.38.0->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 2))
+[2026-11-29T13:43:16.255Z]   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+[2026-11-29T13:43:16.255Z] Collecting iniconfig>=1.0.1 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:43:16.255Z]   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+[2026-11-29T13:43:16.255Z] Collecting packaging>=22 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:43:16.255Z]   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+[2026-11-29T13:43:16.255Z] Collecting pluggy<2,>=1.5 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:43:16.255Z]   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+[2026-11-29T13:43:16.255Z] Collecting pygments>=2.7.2 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:43:16.255Z]   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+[2026-11-29T13:43:16.512Z] Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov==7.0.0->-r requirements-dev.txt (line 3))
+[2026-11-29T13:43:16.512Z]   Downloading coverage-7.17.5-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.3 kB)
+[2026-11-29T13:43:16.769Z] Collecting anyio (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:43:16.769Z]   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+[2026-11-29T13:43:16.769Z] Collecting certifi (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:43:16.769Z]   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+[2026-11-29T13:43:16.769Z] Collecting httpcore==1.* (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:43:16.769Z]   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+[2026-11-29T13:43:16.769Z] Collecting idna (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:43:16.769Z]   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+[2026-11-29T13:43:16.769Z] Downloading fastapi-0.119.1-py3-none-any.whl (108 kB)
+[2026-11-29T13:43:16.769Z] Downloading pydantic-2.12.5-py3-none-any.whl (463 kB)
+[2026-11-29T13:43:16.769Z] Downloading uvicorn-0.38.0-py3-none-any.whl (68 kB)
+[2026-11-29T13:43:16.769Z] Downloading pytest-9.0.1-py3-none-any.whl (373 kB)
+[2026-11-29T13:43:16.769Z] Downloading pytest_cov-7.0.0-py3-none-any.whl (22 kB)
+[2026-11-29T13:43:16.769Z] Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+[2026-11-29T13:43:16.769Z] Downloading pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (801 kB)
+[2026-11-29T13:43:16.769Z]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 801.6/801.6 kB 123.2 MB/s  0:00:00
+[2026-11-29T13:43:16.769Z] Downloading pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+[2026-11-29T13:43:16.769Z]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 150.5 MB/s  0:00:00
+[2026-11-29T13:43:16.769Z] Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+[2026-11-29T13:43:17.026Z] Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+[2026-11-29T13:43:17.026Z] Downloading starlette-0.48.0-py3-none-any.whl (73 kB)
+[2026-11-29T13:43:17.026Z] Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+[2026-11-29T13:43:17.026Z] Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+[2026-11-29T13:43:17.026Z] Downloading click-8.5.1-py3-none-any.whl (126 kB)
+[2026-11-29T13:43:17.026Z] Downloading coverage-7.17.5-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (264 kB)
+[2026-11-29T13:43:17.026Z] Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+[2026-11-29T13:43:17.026Z] Downloading idna-3.20-py3-none-any.whl (69 kB)
+[2026-11-29T13:43:17.026Z] Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+[2026-11-29T13:43:17.026Z] Downloading packaging-26.4-py3-none-any.whl (140 kB)
+[2026-11-29T13:43:17.026Z] Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+[2026-11-29T13:43:17.026Z]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 168.4 MB/s  0:00:00
+[2026-11-29T13:43:17.026Z] Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[2026-11-29T13:43:17.026Z] Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+[2026-11-29T13:43:17.026Z] Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+[2026-11-29T13:43:17.283Z] Installing collected packages: typing-extensions, PyYAML, pygments, pluggy, packaging, iniconfig, idna, h11, coverage, click, certifi, annotated-types, uvicorn, typing-inspection, pytest, pydantic-core, httpcore, anyio, starlette, pytest-cov, pydantic, httpx, fastapi
+[2026-11-29T13:43:19.187Z] 
+[2026-11-29T13:43:19.187Z] Successfully installed PyYAML-6.0.3 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 coverage-7.17.5 fastapi-0.119.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.20 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pydantic-2.12.5 pydantic-core-2.41.5 pygments-2.21.0 pytest-9.0.1 pytest-cov-7.0.0 starlette-0.48.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.38.0
+[2026-11-29T13:43:19.187Z] + pytest --cov=app --cov=scorecard --cov-report=xml:coverage.xml --cov-report=term --junitxml=reports/junit.xml
+[2026-11-29T13:43:20.010Z] ..............................                                           [100%]
+[2026-11-29T13:43:20.010Z] =============================== warnings summary ===============================
+[2026-11-29T13:43:20.010Z] .venv/lib/python3.13/site-packages/starlette/testclient.py:51
+[2026-11-29T13:43:20.010Z]   /home/jenkins/agent/workspace/aura_main/.venv/lib/python3.13/site-packages/starlette/testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+[2026-11-29T13:43:20.010Z]     _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+[2026-11-29T13:43:20.010Z] 
+[2026-11-29T13:43:20.010Z] -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[2026-11-29T13:43:20.010Z] ================================ tests coverage ================================
+[2026-11-29T13:43:20.010Z] _______________ coverage: platform linux, python 3.13.5-final-0 ________________
+[2026-11-29T13:43:20.010Z] 
+[2026-11-29T13:43:20.010Z] Name                    Stmts   Miss  Cover   Missing
+[2026-11-29T13:43:20.010Z] -----------------------------------------------------
+[2026-11-29T13:43:20.010Z] app/__init__.py             1      0   100%
+[2026-11-29T13:43:20.010Z] app/grades.py              38      1    97%   42
+[2026-11-29T13:43:20.010Z] app/main.py                51      2    96%   115-116
+[2026-11-29T13:43:20.010Z] scorecard/__init__.py       1      0   100%
+[2026-11-29T13:43:20.010Z] scorecard/compute.py      142     22    85%   43, 47, 65-67, 78, 87, 92, 94, 96, 103, 110, 117, 125, 131, 164-168, 188, 194
+[2026-11-29T13:43:20.010Z] -----------------------------------------------------
+[2026-11-29T13:43:20.010Z] TOTAL                     233     25    89%
+[2026-11-29T13:43:20.010Z] Coverage XML written to file coverage.xml
+[2026-11-29T13:43:20.010Z] 30 passed, 1 warning in 0.55s
+[2026-11-29T13:43:20.084Z] Post stage
+[2026-11-29T13:43:20.100Z] [Pipeline] junit
+[2026-11-29T13:43:20.106Z] Recording test results
+[2026-11-29T13:43:20.912Z] [Checks API] No suitable checks publisher found.
+[2026-11-29T13:43:20.920Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:43:20.928Z] Archiving artifacts
+[2026-11-29T13:43:21.034Z] [Pipeline] }
+[2026-11-29T13:43:21.046Z] [Pipeline] // stage
+[2026-11-29T13:43:21.053Z] [Pipeline] stage
+[2026-11-29T13:43:21.054Z] [Pipeline] { (Docker image)
+[2026-11-29T13:43:21.067Z] [Pipeline] sh
+[2026-11-29T13:43:21.336Z] + set -euo pipefail
+[2026-11-29T13:43:21.336Z] + docker build -t aura-api:1 -t ***REDACTED***/aura:1 -t ***REDACTED***/aura:latest .
+[2026-11-29T13:43:21.336Z] DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+[2026-11-29T13:43:21.336Z]             Install the buildx component to build images with BuildKit:
+[2026-11-29T13:43:21.336Z]             https://docs.docker.com/go/buildx/
+[2026-11-29T13:43:21.336Z] 
+[2026-11-29T13:43:21.336Z] Sending build context to Docker daemon  83.97kB[2026-11-29T13:43:21.336Z] 
+[2026-11-29T13:43:21.336Z] Step 1/11 : FROM python:3.12-slim-bookworm
+[2026-11-29T13:43:22.263Z] 3.12-slim-bookworm: Pulling from library/python
+[2026-11-29T13:43:22.263Z] b1dd3d113aab: Pulling fs layer
+[2026-11-29T13:43:22.263Z] 38f2d47d8c02: Pulling fs layer
+[2026-11-29T13:43:22.263Z] 35c1cb66845b: Pulling fs layer
+[2026-11-29T13:43:22.263Z] 700042941e8d: Pulling fs layer
+[2026-11-29T13:43:22.263Z] 700042941e8d: Waiting
+[2026-11-29T13:43:22.519Z] 38f2d47d8c02: Verifying Checksum
+[2026-11-29T13:43:22.519Z] 38f2d47d8c02: Download complete
+[2026-11-29T13:43:22.519Z] 35c1cb66845b: Verifying Checksum
+[2026-11-29T13:43:22.519Z] b1dd3d113aab: Verifying Checksum
+[2026-11-29T13:43:22.519Z] b1dd3d113aab: Download complete
+[2026-11-29T13:43:22.775Z] 700042941e8d: Download complete
+[2026-11-29T13:43:23.335Z] b1dd3d113aab: Pull complete
+[2026-11-29T13:43:23.591Z] 38f2d47d8c02: Pull complete
+[2026-11-29T13:43:23.846Z] 35c1cb66845b: Pull complete
+[2026-11-29T13:43:23.846Z] 700042941e8d: Pull complete
+[2026-11-29T13:43:23.846Z] Digest: sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+[2026-11-29T13:43:23.846Z] Status: Downloaded newer image for python:3.12-slim-bookworm
+[2026-11-29T13:43:23.846Z]  ---> f4a31709c79e
+[2026-11-29T13:43:23.846Z] Step 2/11 : ENV PYTHONDONTWRITEBYTECODE=1     PYTHONUNBUFFERED=1     PIP_NO_CACHE_DIR=1     PIP_DISABLE_PIP_VERSION_CHECK=1
+[2026-11-29T13:43:24.104Z]  ---> Running in 51eec58639f5
+[2026-11-29T13:43:24.104Z]  ---> Removed intermediate container 51eec58639f5
+[2026-11-29T13:43:24.104Z]  ---> f3376bc09c75
+[2026-11-29T13:43:24.104Z] Step 3/11 : WORKDIR /app
+[2026-11-29T13:43:24.104Z]  ---> Running in 3df83468748f
+[2026-11-29T13:43:24.104Z]  ---> Removed intermediate container 3df83468748f
+[2026-11-29T13:43:24.104Z]  ---> 792c10d4a8b1
+[2026-11-29T13:43:24.104Z] Step 4/11 : RUN adduser --disabled-password --gecos "" --uid 10001 appuser
+[2026-11-29T13:43:24.104Z]  ---> Running in 12cc8ab85629
+[2026-11-29T13:43:24.104Z] Adding user `appuser' ...
+[2026-11-29T13:43:24.104Z] Adding new group `appuser' (10001) ...
+[2026-11-29T13:43:24.104Z] Adding new user `appuser' (10001) with group `appuser (10001)' ...
+[2026-11-29T13:43:24.104Z] Creating home directory `/home/appuser' ...
+[2026-11-29T13:43:24.104Z] Copying files from `/etc/skel' ...
+[2026-11-29T13:43:24.104Z] Adding new user `appuser' to supplemental / extra groups `users' ...
+[2026-11-29T13:43:24.104Z] Adding user `appuser' to group `users' ...
+[2026-11-29T13:43:24.358Z]  ---> Removed intermediate container 12cc8ab85629
+[2026-11-29T13:43:24.358Z]  ---> 9092f426a3cd
+[2026-11-29T13:43:24.358Z] Step 5/11 : COPY requirements.txt .
+[2026-11-29T13:43:24.358Z]  ---> 0defc5df08a2
+[2026-11-29T13:43:24.358Z] Step 6/11 : RUN pip install --no-cache-dir -r requirements.txt
+[2026-11-29T13:43:24.358Z]  ---> Running in 83ff565fcf03
+[2026-11-29T13:43:25.719Z] Collecting fastapi==0.119.1 (from -r requirements.txt (line 1))
+[2026-11-29T13:43:25.719Z]   Downloading fastapi-0.119.1-py3-none-any.whl.metadata (28 kB)
+[2026-11-29T13:43:25.974Z] Collecting uvicorn==0.38.0 (from -r requirements.txt (line 2))
+[2026-11-29T13:43:25.974Z]   Downloading uvicorn-0.38.0-py3-none-any.whl.metadata (6.8 kB)
+[2026-11-29T13:43:25.974Z] Collecting pydantic==2.12.5 (from -r requirements.txt (line 3))
+[2026-11-29T13:43:25.974Z]   Downloading pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+[2026-11-29T13:43:25.974Z] Collecting starlette<0.49.0,>=0.40.0 (from fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:25.974Z]   Downloading starlette-0.48.0-py3-none-any.whl.metadata (6.3 kB)
+[2026-11-29T13:43:25.974Z] Collecting typing-extensions>=4.8.0 (from fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:25.974Z]   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[2026-11-29T13:43:26.233Z] Collecting click>=7.0 (from uvicorn==0.38.0->-r requirements.txt (line 2))
+[2026-11-29T13:43:26.233Z]   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:43:26.233Z] Collecting h11>=0.8 (from uvicorn==0.38.0->-r requirements.txt (line 2))
+[2026-11-29T13:43:26.233Z]   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+[2026-11-29T13:43:26.233Z] Collecting annotated-types>=0.6.0 (from pydantic==2.12.5->-r requirements.txt (line 3))
+[2026-11-29T13:43:26.233Z]   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+[2026-11-29T13:43:26.798Z] Collecting pydantic-core==2.41.5 (from pydantic==2.12.5->-r requirements.txt (line 3))
+[2026-11-29T13:43:26.798Z]   Downloading pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+[2026-11-29T13:43:26.798Z] Collecting typing-inspection>=0.4.2 (from pydantic==2.12.5->-r requirements.txt (line 3))
+[2026-11-29T13:43:26.798Z]   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:43:26.798Z] Collecting anyio<5,>=3.6.2 (from starlette<0.49.0,>=0.40.0->fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:26.798Z]   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+[2026-11-29T13:43:27.054Z] Collecting idna>=2.8 (from anyio<5,>=3.6.2->starlette<0.49.0,>=0.40.0->fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:27.054Z]   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+[2026-11-29T13:43:27.054Z] Downloading fastapi-0.119.1-py3-none-any.whl (108 kB)
+[2026-11-29T13:43:27.054Z] Downloading uvicorn-0.38.0-py3-none-any.whl (68 kB)
+[2026-11-29T13:43:27.054Z] Downloading pydantic-2.12.5-py3-none-any.whl (463 kB)
+[2026-11-29T13:43:27.054Z] Downloading pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+[2026-11-29T13:43:27.054Z]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 107.3 MB/s eta 0:00:00
+[2026-11-29T13:43:27.054Z] Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+[2026-11-29T13:43:27.054Z] Downloading click-8.5.1-py3-none-any.whl (126 kB)
+[2026-11-29T13:43:27.054Z] Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+[2026-11-29T13:43:27.054Z] Downloading starlette-0.48.0-py3-none-any.whl (73 kB)
+[2026-11-29T13:43:27.054Z] Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[2026-11-29T13:43:27.054Z] Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+[2026-11-29T13:43:27.054Z] Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+[2026-11-29T13:43:27.054Z] Downloading idna-3.20-py3-none-any.whl (69 kB)
+[2026-11-29T13:43:27.054Z] Installing collected packages: typing-extensions, idna, h11, click, annotated-types, uvicorn, typing-inspection, pydantic-core, anyio, starlette, pydantic, fastapi
+[2026-11-29T13:43:27.981Z] Successfully installed annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.119.1 h11-0.16.0 idna-3.20 pydantic-2.12.5 pydantic-core-2.41.5 starlette-0.48.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.38.0
+[2026-11-29T13:43:27.981Z] [91mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[2026-11-29T13:43:28.237Z] [0m ---> Removed intermediate container 83ff565fcf03
+[2026-11-29T13:43:28.237Z]  ---> 2f5fd8f1531c
+[2026-11-29T13:43:28.237Z] Step 7/11 : COPY app ./app
+[2026-11-29T13:43:28.237Z]  ---> 7b44d7f3167d
+[2026-11-29T13:43:28.237Z] Step 8/11 : USER appuser
+[2026-11-29T13:43:28.237Z]  ---> Running in c39c2af35fa9
+[2026-11-29T13:43:28.237Z]  ---> Removed intermediate container c39c2af35fa9
+[2026-11-29T13:43:28.237Z]  ---> 18d872ff8e26
+[2026-11-29T13:43:28.237Z] Step 9/11 : EXPOSE 8000
+[2026-11-29T13:43:28.493Z]  ---> Running in c8b24c8ccd45
+[2026-11-29T13:43:28.493Z]  ---> Removed intermediate container c8b24c8ccd45
+[2026-11-29T13:43:28.493Z]  ---> 4c95cbf6d954
+[2026-11-29T13:43:28.493Z] Step 10/11 : HEALTHCHECK --interval=15s --timeout=3s --start-period=10s --retries=3   CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"
+[2026-11-29T13:43:28.493Z]  ---> Running in e12becf6967d
+[2026-11-29T13:43:28.493Z]  ---> Removed intermediate container e12becf6967d
+[2026-11-29T13:43:28.493Z]  ---> 2026d4da1949
+[2026-11-29T13:43:28.493Z] Step 11/11 : CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+[2026-11-29T13:43:28.493Z]  ---> Running in 8fbd23054077
+[2026-11-29T13:43:28.493Z]  ---> Removed intermediate container 8fbd23054077
+[2026-11-29T13:43:28.493Z]  ---> 25e9214ee680
+[2026-11-29T13:43:28.493Z] Successfully built 25e9214ee680
+[2026-11-29T13:43:28.493Z] Successfully tagged aura-api:1
+[2026-11-29T13:43:28.493Z] Successfully tagged ***REDACTED***/aura:1
+[2026-11-29T13:43:28.493Z] Successfully tagged ***REDACTED***/aura:latest
+[2026-11-29T13:43:28.493Z] + docker image inspect aura-api:1 --format {{.Size}}
+[2026-11-29T13:43:28.493Z] + tee reports/image_size.txt
+[2026-11-29T13:43:28.493Z] 138536154
+[2026-11-29T13:43:28.501Z] [Pipeline] }
+[2026-11-29T13:43:28.512Z] [Pipeline] // stage
+[2026-11-29T13:43:28.521Z] [Pipeline] stage
+[2026-11-29T13:43:28.525Z] [Pipeline] { (Trivy scan)
+[2026-11-29T13:43:28.540Z] [Pipeline] sh
+[2026-11-29T13:43:28.807Z] + set -euo pipefail
+[2026-11-29T13:43:28.807Z] + command -v trivy
+[2026-11-29T13:43:28.807Z] + trivy image --format json --output reports/trivy.json --severity CRITICAL,HIGH,MEDIUM,LOW aura-api:1
+[2026-11-29T13:43:28.807Z] 2026-11-29T13:43:28Z	INFO	[vulndb] Need to update DB
+[2026-11-29T13:43:28.807Z] 2026-11-29T13:43:28Z	INFO	[vulndb] Downloading vulnerability DB...
+[2026-11-29T13:43:28.807Z] 2026-11-29T13:43:28Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+[2026-11-29T13:43:40.147Z] 19.77 MiB / 138.86 MiB [-------->___________________________________________________] 14.24% ? p/s ?53.59 MiB / 138.86 MiB [----------------------->____________________________________] 38.60% ? p/s ?101.20 MiB / 138.86 MiB [------------------------------------------->_______________] 72.88% ? p/s ?138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 198.41 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 198.41 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 198.41 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 185.61 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 185.61 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 185.61 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 173.63 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 173.63 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 173.63 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 162.43 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 162.43 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 162.43 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 151.95 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 151.95 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 151.95 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 142.15 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 142.15 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 142.15 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 132.98 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 132.98 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 132.98 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 124.40 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 124.40 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 124.40 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 116.37 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 116.37 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 116.37 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 108.86 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 108.86 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 108.86 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 101.84 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 101.84 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 101.84 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 95.27 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 95.27 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 95.27 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 89.12 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 89.12 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 89.12 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 83.37 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 83.37 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 83.37 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 77.99 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 77.99 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 77.99 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 72.96 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 72.96 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------------] 100.00% 14.11 MiB p/s 10s2026-11-29T13:43:39Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+[2026-11-29T13:43:40.147Z] 2026-11-29T13:43:39Z	INFO	[vuln] Vulnerability scanning is enabled
+[2026-11-29T13:43:40.147Z] 2026-11-29T13:43:39Z	INFO	[secret] Secret scanning is enabled
+[2026-11-29T13:43:40.147Z] 2026-11-29T13:43:39Z	INFO	[secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+[2026-11-29T13:43:40.147Z] 2026-11-29T13:43:39Z	INFO	[secret] Please see https://trivy.dev/docs/v0.76/guide/scanner/secret#recommendation for faster secret detection
+[2026-11-29T13:43:41.513Z] 2026-11-29T13:43:41Z	INFO	[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.
+[2026-11-29T13:43:41.513Z] 2026-11-29T13:43:41Z	INFO	Detected OS	family="debian" version="12.15"
+[2026-11-29T13:43:41.513Z] 2026-11-29T13:43:41Z	INFO	[debian] Detecting vulnerabilities...	os_version="12" pkg_num=105
+[2026-11-29T13:43:41.513Z] unexpected fault address 0x7ff8d5672000
+[2026-11-29T13:43:41.513Z] fatal error: fault
+[2026-11-29T13:43:41.513Z] [signal SIGSEGV: segmentation violation code=0x1 addr=0x7ff8d5672000 pc=0x96e717]
+[2026-11-29T13:43:41.513Z] 
+[2026-11-29T13:43:41.513Z] goroutine 1 gp=0x24b97994e1e0 m=7 mp=0x24b97a036008 [running]:
+[2026-11-29T13:43:41.513Z] runtime.throw({0x4dcc7c3?, 0x4e0c4a4?})
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/panic.go:1243 +0x48 fp=0x24b97b0a00f0 sp=0x24b97b0a00c0 pc=0x48fc68
+[2026-11-29T13:43:41.513Z] runtime.sigpanic()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/signal_unix.go:945 +0x285 fp=0x24b97b0a0150 sp=0x24b97b0a00f0 pc=0x491fc5
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt/internal/common.(*Page).FastCheck(0x7ff8d5672000, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/internal/common/page.go:91 +0x17 fp=0x24b97b0a01a8 sp=0x24b97b0a0150 pc=0x96e717
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt.(*Tx).page(0x24b97bae1560?, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/tx.go:640 +0x7a fp=0x24b97b0a01e0 sp=0x24b97b0a01a8 pc=0x988a5a
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt.(*Bucket).pageNode(0x0?, 0xc2bb28e35dd1213f?)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/bucket.go:954 +0x85 fp=0x24b97b0a0228 sp=0x24b97b0a01e0 pc=0x97a705
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt.(*Cursor).search(0x24b97b0a0350, {0x24b97b0a04f7, 0x9, 0x20}, 0x9ff59b8?)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/cursor.go:284 +0x45 fp=0x24b97b0a02c8 sp=0x24b97b0a0228 pc=0x97b5c5
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt.(*Cursor).seek(0x24b97b0a0350, {0x24b97b0a04f7?, 0x24b97b8a9cf0?, 0x9?})
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/cursor.go:162 +0x2e fp=0x24b97b0a0300 sp=0x24b97b0a02c8 pc=0x97afce
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt.(*Bucket).Bucket(0x24b979f55978, {0x24b97b0a04f7, 0x9, 0x2?})
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/bucket.go:97 +0xad fp=0x24b97b0a0380 sp=0x24b97b0a0300 pc=0x975f2d
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt.(*Tx).Bucket(...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/tx.go:112
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy-db/pkg/db.Config.forEach.func1(0x24b979f55960)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/aquasecurity/trivy-db@v0.0.0-20261012084708-cbebf2ecd6df/pkg/db/db.go:238 +0x20f fp=0x24b97b0a0768 sp=0x24b97b0a0380 pc=0x429234f
+[2026-11-29T13:43:41.513Z] go.etcd.io/bbolt.(*DB).View(0x0?, 0x24b97b0a0a70)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/go.etcd.io/bbolt@v1.5.0/db.go:953 +0x6c fp=0x24b97b0a07d0 sp=0x24b97b0a0768 pc=0x97fdec
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy-db/pkg/db.Config.forEach({}, {0x24b97bbf1760, 0x2, 0x2})
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/aquasecurity/trivy-db@v0.0.0-20261012084708-cbebf2ecd6df/pkg/db/db.go:222 +0x1bb fp=0x24b97b0a0ac0 sp=0x24b97b0a07d0 pc=0x428f0db
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy-db/pkg/db.Config.ForEachAdvisory(...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/aquasecurity/trivy-db@v0.0.0-20261012084708-cbebf2ecd6df/pkg/db/advisory.go:21
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy-db/pkg/db.Config.GetAdvisories({}, {0x24b97b8a9cf0, 0x9}, {0x24b97b0fd1b7, 0x7})
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/aquasecurity/trivy-db@v0.0.0-20261012084708-cbebf2ecd6df/pkg/db/advisory.go:26 +0x2b4 fp=0x24b97b0a1000 sp=0x24b97b0a0ac0 pc=0x428bfd4
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy-db/pkg/db.(*Config).GetAdvisories(0x0?, {0x24b97b8a9cf0?, 0x0?}, {0x24b97b0fd1b7?, 0x5aaec30?})
+[2026-11-29T13:43:41.513Z] 	<autogenerated>:1 +0x2e fp=0x24b97b0a1030 sp=0x24b97b0a1000 pc=0x4293a2e
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy-db/pkg/vulnsrc/debian.VulnSrc.Get({0xa8d7cd8, {0xa8b3a60, 0xac7b5e0}, 0x24b97a247850, 0x24b97a39e990, 0x24b97a39e9c0, 0x24b97a39e9f0, 0x24b97a39ea20, 0x24b97a39ea50, 0x24b97a39ea80}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/aquasecurity/trivy-db@v0.0.0-20261012084708-cbebf2ecd6df/pkg/vulnsrc/debian/debian.go:511 +0x369 fp=0x24b97b0a13e0 sp=0x24b97b0a1030 pc=0x497cfa9
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/detector/ospkg/debian.(*Scanner).Detect(0x24b97a187db0, {0xa896e18, 0x24b97bae1050}, {0x24b97b828b80?, 0x6?}, 0x24b97b828b80?, {0x24b97af50000, 0x69, 0x0?})
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/detector/ospkg/debian/debian.go:72 +0x62a fp=0x24b97b0a1ac8 sp=0x24b97b0a13e0 pc=0x498138a
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/detector/ospkg.(*Detector).Detect(0x24b97a57e7e0, {0xa896ec0?, 0x24b97a2ae000?})
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/detector/ospkg/detect.go:147 +0x3c3 fp=0x24b97b0a1da0 sp=0x24b97b0a1ac8 pc=0x49bff83
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/scan/ospkg.(*scanner).Scan(_, {_, _}, {{0x7ffff357a7b6, 0xa}, {{0x24b97b828b58, 0x6}, {0x24b97b828b80, 0x5}, 0x0, ...}, ...}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/scan/ospkg/scan.go:67 +0x786 fp=0x24b97b0a2060 sp=0x24b97b0a1da0 pc=0x49c0ba6
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/scan/local.Service.scanVulnerabilities({{_, _}, {_, _}, {_, _}, {{_, _}}}, {0xa896ec0, 0x24b97a2ae000}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/scan/local/service.go:208 +0x289 fp=0x24b97b0a25f8 sp=0x24b97b0a2060 pc=0x4ab3889
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/scan/local.Service.ScanTarget({{_, _}, {_, _}, {_, _}, {{_, _}}}, {0xa896ec0, 0x24b97a2ae000}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/scan/local/service.go:150 +0x356 fp=0x24b97b0a2ac0 sp=0x24b97b0a25f8 pc=0x4ab29d6
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/scan/local.Service.Scan({{_, _}, {_, _}, {_, _}, {{_, _}}}, {0xa896ec0, 0x24b97a2ae000}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/scan/local/service.go:127 +0x1549 fp=0x24b97b0a39b0 sp=0x24b97b0a2ac0 pc=0x4ab20c9
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/scan/local.(*Service).Scan(_, {_, _}, {_, _}, {_, _}, {0x24b97a64d100, 0x9, 0x10}, ...)
+[2026-11-29T13:43:41.513Z] 	<autogenerated>:1 +0x1c5 fp=0x24b97b0a3c70 sp=0x24b97b0a39b0 pc=0x4ab8da5
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/scan.Service.ScanArtifact({{_, _}, {_, _}}, {_, _}, {{0x24b979e67340, 0x2, 0x2}, {0x24b97a9b2900, ...}, ...})
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/scan/service.go:63 +0x364 fp=0x24b97b0a4c58 sp=0x24b97b0a3c70 pc=0x4667d64
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scan(_, {_, _}, {{{0x4df0809, 0xa}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:710 +0x4de fp=0x24b97b0a67a0 sp=0x24b97b0a4c58 pc=0x4ac087e
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).scanArtifact(_, {_, _}, {{{0x4df0809, 0xa}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:302 +0xb7 fp=0x24b97b0a7850 sp=0x24b97b0a67a0 pc=0x4abaab7
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands/artifact.(*runner).ScanImage(_, {_, _}, {{{0x4df0809, 0xa}, 0x0, 0x0, 0x0, 0x0, 0x0, ...}, ...})
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:219 +0x145 fp=0x24b97b0a88f0 sp=0x24b97b0a7850 pc=0x4ab9b65
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands/artifact.Runner.ScanImage-fm({_, _}, {{{0x4df0809, 0xa}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x45d964b800, ...}, ...})
+[2026-11-29T13:43:41.513Z] 	<autogenerated>:1 +0xb4 fp=0x24b97b0a9988 sp=0x24b97b0a88f0 pc=0x4ac4c74
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands/artifact.run({_, _}, {{{0x4df0809, 0xa}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x45d964b800, ...}, ...}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:450 +0x76e fp=0x24b97b0ab338 sp=0x24b97b0a9988 pc=0x4abc8ce
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands/artifact.Run({_, _}, {{{0x4df0809, 0xa}, 0x0, 0x0, 0x0, 0x0, 0x0, 0x45d964b800, ...}, ...}, ...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/commands/artifact/run.go:409 +0x1ff fp=0x24b97b0ac818 sp=0x24b97b0ab338 pc=0x4abbabf
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands.NewImageCommand.func2(0x24b97a62bb08, {0x24b97a29ba40?, 0x1?, 0x7?})
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/commands/app.go:337 +0xf9 fp=0x24b97b0ada38 sp=0x24b97b0ac818 pc=0x4b1c239
+[2026-11-29T13:43:41.513Z] github.com/spf13/cobra.(*Command).execute(0x24b97a62bb08, {0x24b97a29b9d0, 0x7, 0x7})
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1015 +0xb3c fp=0x24b97b0adbe0 sp=0x24b97b0ada38 pc=0x68bc9c
+[2026-11-29T13:43:41.513Z] github.com/spf13/cobra.(*Command).ExecuteC(0x24b97a62b808)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1148 +0x450 fp=0x24b97b0adcd0 sp=0x24b97b0adbe0 pc=0x68c550
+[2026-11-29T13:43:41.513Z] github.com/spf13/cobra.(*Command).Execute(...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1071
+[2026-11-29T13:43:41.513Z] github.com/spf13/cobra.(*Command).ExecuteContext(...)
+[2026-11-29T13:43:41.513Z] 	/home/runner/go/pkg/mod/github.com/spf13/cobra@v1.10.2/command.go:1064
+[2026-11-29T13:43:41.513Z] github.com/aquasecurity/trivy/pkg/commands.Run({0xa8971d0, 0x24b97a9c8ac0})
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/pkg/commands/run.go:23 +0x67 fp=0x24b97b0add38 sp=0x24b97b0adcd0 pc=0x4b1b8e7
+[2026-11-29T13:43:41.513Z] main.run()
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/cmd/trivy/main.go:48 +0x17b fp=0x24b97b0adde8 sp=0x24b97b0add38 pc=0x4d4931b
+[2026-11-29T13:43:41.513Z] main.main()
+[2026-11-29T13:43:41.513Z] 	/home/runner/work/trivy/trivy/cmd/trivy/main.go:19 +0x1f fp=0x24b97b0adeb8 sp=0x24b97b0adde8 pc=0x4d48fbf
+[2026-11-29T13:43:41.513Z] runtime.main()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:302 +0x427 fp=0x24b97b0adfe0 sp=0x24b97b0adeb8 pc=0x457147
+[2026-11-29T13:43:41.513Z] runtime.goexit({})
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b97b0adfe8 sp=0x24b97b0adfe0 pc=0x4970e1
+[2026-11-29T13:43:41.513Z] 
+[2026-11-29T13:43:41.513Z] goroutine 2 gp=0x24b97994e780 m=nil [force gc (idle)]:
+[2026-11-29T13:43:41.513Z] runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a04fa8 sp=0x24b979a04f88 pc=0x48fd8a
+[2026-11-29T13:43:41.513Z] runtime.goparkunlock(...)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:480
+[2026-11-29T13:43:41.513Z] runtime.forcegchelper()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:387 +0xb3 fp=0x24b979a04fe0 sp=0x24b979a04fa8 pc=0x457413
+[2026-11-29T13:43:41.513Z] runtime.goexit({})
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a04fe8 sp=0x24b979a04fe0 pc=0x4970e1
+[2026-11-29T13:43:41.513Z] created by runtime.init.7 in goroutine 1
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:375 +0x1a
+[2026-11-29T13:43:41.513Z] 
+[2026-11-29T13:43:41.513Z] goroutine 3 gp=0x24b97994ed20 m=nil [GC sweep wait]:
+[2026-11-29T13:43:41.513Z] runtime.gopark(0x1?, 0x0?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a05788 sp=0x24b979a05768 pc=0x48fd8a
+[2026-11-29T13:43:41.513Z] runtime.goparkunlock(...)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:480
+[2026-11-29T13:43:41.513Z] runtime.bgsweep(0x24b9799fe000)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgcsweep.go:324 +0x151 fp=0x24b979a057c8 sp=0x24b979a05788 pc=0x43fb71
+[2026-11-29T13:43:41.513Z] runtime.gcenable.gowrap1()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:214 +0x17 fp=0x24b979a057e0 sp=0x24b979a057c8 pc=0x485637
+[2026-11-29T13:43:41.513Z] runtime.goexit({})
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a057e8 sp=0x24b979a057e0 pc=0x4970e1
+[2026-11-29T13:43:41.513Z] created by runtime.gcenable in goroutine 1
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:214 +0x66
+[2026-11-29T13:43:41.513Z] 
+[2026-11-29T13:43:41.513Z] goroutine 4 gp=0x24b97994ef00 m=nil [sleep]:
+[2026-11-29T13:43:41.513Z] runtime.gopark(0x24b979a34000?, 0x24a954b7788d?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a05f38 sp=0x24b979a05f18 pc=0x48fd8a
+[2026-11-29T13:43:41.513Z] runtime.goparkunlock(...)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:480
+[2026-11-29T13:43:41.513Z] runtime.(*scavengerState).sleep(0xac55f60, 0x412eca7200000000)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgcscavenge.go:504 +0xf6 fp=0x24b979a05fa8 sp=0x24b979a05f38 pc=0x43d836
+[2026-11-29T13:43:41.513Z] runtime.bgscavenge(0x24b9799fe000)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgcscavenge.go:662 +0x74 fp=0x24b979a05fc8 sp=0x24b979a05fa8 pc=0x43dbf4
+[2026-11-29T13:43:41.513Z] runtime.gcenable.gowrap2()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:215 +0x17 fp=0x24b979a05fe0 sp=0x24b979a05fc8 pc=0x4855f7
+[2026-11-29T13:43:41.513Z] runtime.goexit({})
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a05fe8 sp=0x24b979a05fe0 pc=0x4970e1
+[2026-11-29T13:43:41.513Z] created by runtime.gcenable in goroutine 1
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:215 +0xa5
+[2026-11-29T13:43:41.513Z] 
+[2026-11-29T13:43:41.513Z] goroutine 5 gp=0x24b97994f4a0 m=nil [GOMAXPROCS updater (idle)]:
+[2026-11-29T13:43:41.513Z] runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a04788 sp=0x24b979a04768 pc=0x48fd8a
+[2026-11-29T13:43:41.513Z] runtime.goparkunlock(...)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:480
+[2026-11-29T13:43:41.513Z] runtime.updateMaxProcsGoroutine()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:7146 +0xe7 fp=0x24b979a047e0 sp=0x24b979a04788 pc=0x464867
+[2026-11-29T13:43:41.513Z] runtime.goexit({})
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a047e8 sp=0x24b979a047e0 pc=0x4970e1
+[2026-11-29T13:43:41.513Z] created by runtime.defaultGOMAXPROCSUpdateEnable in goroutine 1
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:7134 +0x37
+[2026-11-29T13:43:41.513Z] 
+[2026-11-29T13:43:41.513Z] goroutine 17 gp=0x24b979a843c0 m=nil [finalizer wait]:
+[2026-11-29T13:43:41.513Z] runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a00620 sp=0x24b979a00600 pc=0x48fd8a
+[2026-11-29T13:43:41.513Z] runtime.runFinalizers()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mfinal.go:210 +0x107 fp=0x24b979a007e0 sp=0x24b979a00620 pc=0x430bc7
+[2026-11-29T13:43:41.513Z] runtime.goexit({})
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a007e8 sp=0x24b979a007e0 pc=0x4970e1
+[2026-11-29T13:43:41.513Z] created by runtime.createfing in goroutine 1
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mfinal.go:172 +0x3d
+[2026-11-29T13:43:41.513Z] 
+[2026-11-29T13:43:41.513Z] goroutine 18 gp=0x24b979d17680 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.513Z] runtime.gopark(0x24a9180b2c3f?, 0x3?, 0x62?, 0xa0?, 0x0?)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a00f40 sp=0x24b979a00f20 pc=0x48fd8a
+[2026-11-29T13:43:41.513Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979a00fc8 sp=0x24b979a00f40 pc=0x43400b
+[2026-11-29T13:43:41.513Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.513Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979a00fe0 sp=0x24b979a00fc8 pc=0x485b37
+[2026-11-29T13:43:41.513Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a00fe8 sp=0x24b979a00fe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 33 gp=0x24b979e04000 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24a91807cf56?, 0x1?, 0x34?, 0xe3?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979e0a740 sp=0x24b979e0a720 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979e0a7c8 sp=0x24b979e0a740 pc=0x43400b
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979e0a7e0 sp=0x24b979e0a7c8 pc=0x485b37
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979e0a7e8 sp=0x24b979e0a7e0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 6 gp=0x24b97994f680 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24a9180272d3?, 0x1?, 0x7?, 0x6?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a06740 sp=0x24b979a06720 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979a067c8 sp=0x24b979a06740 pc=0x43400b
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979a067e0 sp=0x24b979a067c8 pc=0x485b37
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a067e8 sp=0x24b979a067e0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 7 gp=0x24b97994f860 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24a9180bfe09?, 0x0?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a06f40 sp=0x24b979a06f20 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979a06fc8 sp=0x24b979a06f40 pc=0x43400b
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979a06fe0 sp=0x24b979a06fc8 pc=0x485b37
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a06fe8 sp=0x24b979a06fe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 19 gp=0x24b979d17860 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24a9180bcefa?, 0x3?, 0x8e?, 0x9f?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a01740 sp=0x24b979a01720 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979a017c8 sp=0x24b979a01740 pc=0x43400b
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979a017e0 sp=0x24b979a017c8 pc=0x485b37
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a017e8 sp=0x24b979a017e0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 34 gp=0x24b979e041e0 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24a61822dec7?, 0x1?, 0x22?, 0x47?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979e0af40 sp=0x24b979e0af20 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979e0afc8 sp=0x24b979e0af40 pc=0x43400b
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979e0afe0 sp=0x24b979e0afc8 pc=0x485b37
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979e0afe8 sp=0x24b979e0afe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 8 gp=0x24b97994fa40 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0xac81ee0?, 0x1?, 0x70?, 0x17?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a07740 sp=0x24b979a07720 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979a077c8 sp=0x24b979a07740 pc=0x43400b
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979a077e0 sp=0x24b979a077c8 pc=0x485b37
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a077e8 sp=0x24b979a077e0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 9 gp=0x24b97994fc20 m=nil [GC worker (idle)]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24a918027372?, 0x3?, 0xe8?, 0xc4?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979a07f40 sp=0x24b979a07f20 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkWorker(0x24b979c561c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1807 +0xeb fp=0x24b979a07fc8 sp=0x24b979a07f40 pc=0x43400b
+[2026-11-29T13:43:41.514Z] runtime.gcBgMarkStartWorkers.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0x17 fp=0x24b979a07fe0 sp=0x24b979a07fc8 pc=0x485b37
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979a07fe8 sp=0x24b979a07fe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.gcBgMarkStartWorkers in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mgc.go:1711 +0xfc
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 49 gp=0x24b97a0383c0 m=nil [cleanup wait]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979e0cf68 sp=0x24b979e0cf48 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.goparkunlock(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:480
+[2026-11-29T13:43:41.514Z] runtime.(*cleanupQueue).dequeue(0xac56500)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mcleanup.go:522 +0xd3 fp=0x24b979e0cfa0 sp=0x24b979e0cf68 pc=0x42d173
+[2026-11-29T13:43:41.514Z] runtime.runCleanups()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mcleanup.go:718 +0x45 fp=0x24b979e0cfe0 sp=0x24b979e0cfa0 pc=0x42d7e5
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979e0cfe8 sp=0x24b979e0cfe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.(*cleanupQueue).createGs in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/mcleanup.go:672 +0xa5
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 66 gp=0x24b97a038780 m=nil [IO wait]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x7dc131?, 0x0?, 0x27?, 0x0?, 0x27?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b97ad17820 sp=0x24b97ad17800 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.netpollblock(0xffffffffffffffff?, 0x7ad178a0?, 0xb9?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/netpoll.go:575 +0xf7 fp=0x24b97ad17858 sp=0x24b97ad17820 pc=0x450137
+[2026-11-29T13:43:41.514Z] internal/poll.runtime_pollWait(0x7ff8cee69800, 0x72)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/netpoll.go:351 +0x85 fp=0x24b97ad17878 sp=0x24b97ad17858 pc=0x48ef85
+[2026-11-29T13:43:41.514Z] internal/poll.(*pollDesc).wait(0x24b97a986180?, 0x24b97a37c000?, 0x0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_poll_runtime.go:84 +0x27 fp=0x24b97ad178b0 sp=0x24b97ad17878 pc=0x4d8a87
+[2026-11-29T13:43:41.514Z] internal/poll.(*pollDesc).waitRead(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_poll_runtime.go:89
+[2026-11-29T13:43:41.514Z] internal/poll.(*FD).Read(0x24b97a986180, {0x24b97a37c000, 0xa000, 0xa000})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_unix.go:170 +0x2a8 fp=0x24b97ad17948 sp=0x24b97ad178b0 pc=0x4d9b08
+[2026-11-29T13:43:41.514Z] net.(*netFD).Read(0x24b97a986180, {0x24b97a37c000?, 0x0?, 0x24b97ad179d8?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/fd_posix.go:68 +0x25 fp=0x24b97ad17990 sp=0x24b97ad17948 pc=0x5e88c5
+[2026-11-29T13:43:41.514Z] net.(*conn).Read(0x24b97a354f60, {0x24b97a37c000?, 0x24b97ad17a00?, 0x0?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/net.go:196 +0x45 fp=0x24b97ad179d8 sp=0x24b97ad17990 pc=0x5f8385
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).readFromUntil(0x24b97a493808, {0xa83fdf0, 0x24b97a354f60}, 0x24b97ad17c20?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:820 +0xf4 fp=0x24b97ad17a48 sp=0x24b97ad179d8 pc=0x7e5d74
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).readRecordOrCCS(0x24b97a493808, 0x0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:626 +0x3fb fp=0x24b97ad17c30 sp=0x24b97ad17a48 pc=0x7e2ddb
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).readRecord(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:588
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).Read(0x24b97a493808, {0x24b97a283000, 0x1000, 0x24b97a493808?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:1392 +0x148 fp=0x24b97ad17c98 sp=0x24b97ad17c30 pc=0x7e9588
+[2026-11-29T13:43:41.514Z] bufio.(*Reader).Read(0x24b97b0eca20, {0x24b979e49304, 0x9, 0x8a7185?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/bufio/bufio.go:245 +0x193 fp=0x24b97ad17cd0 sp=0x24b97ad17c98 pc=0x6104d3
+[2026-11-29T13:43:41.514Z] io.ReadAtLeast({0xa83de10, 0x24b97b0eca20}, {0x24b979e49304, 0x9, 0x9}, 0x9)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/io.go:335 +0x83 fp=0x24b97ad17d18 sp=0x24b97ad17cd0 pc=0x4ccc23
+[2026-11-29T13:43:41.514Z] io.ReadFull(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/io.go:354
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.readFrameHeader({0x24b979e49304, 0x9, 0x89b967?}, {0xa83de10?, 0x24b97b0eca20?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/frame.go:252 +0x65 fp=0x24b97ad17d68 sp=0x24b97ad17d18 pc=0x876ca5
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*Framer).ReadFrameHeader(0x24b979e492c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/frame.go:525 +0x67 fp=0x24b97ad17de0 sp=0x24b97ad17d68 pc=0x877307
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*Framer).ReadFrame(0x24b979e492c0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/frame.go:584 +0x18 fp=0x24b97ad17e18 sp=0x24b97ad17de0 pc=0x877a98
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*clientConnReadLoop).run(0x24b97ad17fa8)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:2076 +0xdb fp=0x24b97ad17f60 sp=0x24b97ad17e18 pc=0x89747b
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*ClientConn).readLoop(0x24b97afd2000)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:1942 +0x52 fp=0x24b97ad17fc8 sp=0x24b97ad17f60 pc=0x896a32
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*Transport).newClientConn.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:701 +0x17 fp=0x24b97ad17fe0 sp=0x24b97ad17fc8 pc=0x8a3137
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b97ad17fe8 sp=0x24b97ad17fe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by net/http/internal/http2.(*Transport).newClientConn in goroutine 65
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:701 +0xd87
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 52 gp=0x24b97a52f0e0 m=nil [select, locked to thread]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24b979e0bfa8?, 0x2?, 0x2?, 0x0?, 0x24b979e0bf94?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979e0be18 sp=0x24b979e0bdf8 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.selectgo(0x24b979e0bfa8, 0x24b979e0bf90, 0x0?, 0x0, 0x1?, 0x1)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/select.go:351 +0xa97 fp=0x24b979e0bf58 sp=0x24b979e0be18 pc=0x4694f7
+[2026-11-29T13:43:41.514Z] runtime.ensureSigM.func1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/signal_unix.go:1093 +0x188 fp=0x24b979e0bfe0 sp=0x24b979e0bf58 pc=0x48a1c8
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979e0bfe8 sp=0x24b979e0bfe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by runtime.ensureSigM in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/signal_unix.go:1076 +0xc5
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 35 gp=0x24b97a336000 m=2 mp=0x24b9799fa808 [syscall]:
+[2026-11-29T13:43:41.514Z] runtime.notetsleepg(0xac7f8c0, 0xffffffffffffffff)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/lock_futex.go:123 +0x29 fp=0x24b979e06fa0 sp=0x24b979e06f78 pc=0x4229c9
+[2026-11-29T13:43:41.514Z] os/signal.signal_recv()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/sigqueue.go:152 +0x98 fp=0x24b979e06fc0 sp=0x24b979e06fa0 pc=0x4921d8
+[2026-11-29T13:43:41.514Z] os/signal.loop()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/os/signal/signal_unix.go:23 +0x13 fp=0x24b979e06fe0 sp=0x24b979e06fc0 pc=0x15c3d73
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979e06fe8 sp=0x24b979e06fe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by os/signal.Notify.func2.1 in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/os/signal/signal.go:164 +0x1f
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 23 gp=0x24b97a52f2c0 m=nil [select]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24b979e0d798?, 0x2?, 0x0?, 0x0?, 0x24b979e0d78c?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979e0d618 sp=0x24b979e0d5f8 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.selectgo(0x24b979e0d798, 0x24b979e0d788, 0x0?, 0x0, 0x0?, 0x1)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/select.go:351 +0xa97 fp=0x24b979e0d758 sp=0x24b979e0d618 pc=0x4694f7
+[2026-11-29T13:43:41.514Z] os/signal.NotifyContext.func1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/os/signal/signal.go:304 +0x7c fp=0x24b979e0d7e0 sp=0x24b979e0d758 pc=0x15c417c
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979e0d7e8 sp=0x24b979e0d7e0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by os/signal.NotifyContext in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/os/signal/signal.go:303 +0x165
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 24 gp=0x24b97a52f4a0 m=nil [chan receive]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b979e0dea8 sp=0x24b979e0de88 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.chanrecv(0x24b9799cc4d0, 0x0, 0x1)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/chan.go:667 +0x4ae fp=0x24b979e0df20 sp=0x24b979e0dea8 pc=0x41cd6e
+[2026-11-29T13:43:41.514Z] runtime.chanrecv1(0x0?, 0x0?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/chan.go:509 +0x12 fp=0x24b979e0df48 sp=0x24b979e0df20 pc=0x41c892
+[2026-11-29T13:43:41.514Z] github.com/aquasecurity/trivy/pkg/commands.NotifyContext.func1()
+[2026-11-29T13:43:41.514Z] 	/home/runner/work/trivy/trivy/pkg/commands/signal.go:24 +0x38 fp=0x24b979e0dfe0 sp=0x24b979e0df48 pc=0x4b1f9f8
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b979e0dfe8 sp=0x24b979e0dfe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by github.com/aquasecurity/trivy/pkg/commands.NotifyContext in goroutine 1
+[2026-11-29T13:43:41.514Z] 	/home/runner/work/trivy/trivy/pkg/commands/signal.go:23 +0xf7
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 46 gp=0x24b97a9a4f00 m=nil [IO wait]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24b97a36d898?, 0x4d5ebd8?, 0x46?, 0x95?, 0x1a?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b97a36d820 sp=0x24b97a36d800 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.netpollblock(0xffffffffffffffff?, 0x7a36d8a0?, 0xb9?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/netpoll.go:575 +0xf7 fp=0x24b97a36d858 sp=0x24b97a36d820 pc=0x450137
+[2026-11-29T13:43:41.514Z] internal/poll.runtime_pollWait(0x7ff8cee69600, 0x72)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/netpoll.go:351 +0x85 fp=0x24b97a36d878 sp=0x24b97a36d858 pc=0x48ef85
+[2026-11-29T13:43:41.514Z] internal/poll.(*pollDesc).wait(0x24b97a986100?, 0x24b97a0c9300?, 0x0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_poll_runtime.go:84 +0x27 fp=0x24b97a36d8b0 sp=0x24b97a36d878 pc=0x4d8a87
+[2026-11-29T13:43:41.514Z] internal/poll.(*pollDesc).waitRead(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_poll_runtime.go:89
+[2026-11-29T13:43:41.514Z] internal/poll.(*FD).Read(0x24b97a986100, {0x24b97a0c9300, 0x1300, 0x1300})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_unix.go:170 +0x2a8 fp=0x24b97a36d948 sp=0x24b97a36d8b0 pc=0x4d9b08
+[2026-11-29T13:43:41.514Z] net.(*netFD).Read(0x24b97a986100, {0x24b97a0c9300?, 0x28?, 0x24b97a36d9d8?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/fd_posix.go:68 +0x25 fp=0x24b97a36d990 sp=0x24b97a36d948 pc=0x5e88c5
+[2026-11-29T13:43:41.514Z] net.(*conn).Read(0x24b97aa82060, {0x24b97a0c9300?, 0x24b97a36da00?, 0x0?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/net.go:196 +0x45 fp=0x24b97a36d9d8 sp=0x24b97a36d990 pc=0x5f8385
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).readFromUntil(0x24b97af6e008, {0xa83fdf0, 0x24b97aa82060}, 0x24b97a36dc20?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:820 +0xf4 fp=0x24b97a36da48 sp=0x24b97a36d9d8 pc=0x7e5d74
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).readRecordOrCCS(0x24b97af6e008, 0x0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:626 +0x3fb fp=0x24b97a36dc30 sp=0x24b97a36da48 pc=0x7e2ddb
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).readRecord(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:588
+[2026-11-29T13:43:41.514Z] crypto/tls.(*Conn).Read(0x24b97af6e008, {0x24b97a8c2000, 0x1000, 0x484a40?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/crypto/tls/conn.go:1392 +0x148 fp=0x24b97a36dc98 sp=0x24b97a36dc30 pc=0x7e9588
+[2026-11-29T13:43:41.514Z] bufio.(*Reader).Read(0x24b979a35860, {0x24b979c617b4, 0x9, 0xa83d390?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/bufio/bufio.go:245 +0x193 fp=0x24b97a36dcd0 sp=0x24b97a36dc98 pc=0x6104d3
+[2026-11-29T13:43:41.514Z] io.ReadAtLeast({0xa83de10, 0x24b979a35860}, {0x24b979c617b4, 0x9, 0x9}, 0x9)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/io.go:335 +0x83 fp=0x24b97a36dd18 sp=0x24b97a36dcd0 pc=0x4ccc23
+[2026-11-29T13:43:41.514Z] io.ReadFull(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/io/io.go:354
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.readFrameHeader({0x24b979c617b4, 0x9, 0x19c?}, {0xa83de10?, 0x24b979a35860?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/frame.go:252 +0x65 fp=0x24b97a36dd68 sp=0x24b97a36dd18 pc=0x876ca5
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*Framer).ReadFrameHeader(0x24b979c61770)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/frame.go:525 +0x67 fp=0x24b97a36dde0 sp=0x24b97a36dd68 pc=0x877307
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*Framer).ReadFrame(0x24b979c61770)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/frame.go:584 +0x18 fp=0x24b97a36de18 sp=0x24b97a36dde0 pc=0x877a98
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*clientConnReadLoop).run(0x24b97a36dfa8)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:2076 +0xdb fp=0x24b97a36df60 sp=0x24b97a36de18 pc=0x89747b
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*ClientConn).readLoop(0x24b97a7e0fc0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:1942 +0x52 fp=0x24b97a36dfc8 sp=0x24b97a36df60 pc=0x896a32
+[2026-11-29T13:43:41.514Z] net/http/internal/http2.(*Transport).newClientConn.gowrap1()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:701 +0x17 fp=0x24b97a36dfe0 sp=0x24b97a36dfc8 pc=0x8a3137
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b97a36dfe8 sp=0x24b97a36dfe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by net/http/internal/http2.(*Transport).newClientConn in goroutine 45
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/internal/http2/transport.go:701 +0xd87
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 29 gp=0x24b97a7c8780 m=nil [IO wait]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24b97a372b10?, 0x48df33?, 0x80?, 0xb6?, 0x24b97a372c40?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b97a372af0 sp=0x24b97a372ad0 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.netpollblock(0xffffffffffffffff?, 0x7a372b70?, 0xb9?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/netpoll.go:575 +0xf7 fp=0x24b97a372b28 sp=0x24b97a372af0 pc=0x450137
+[2026-11-29T13:43:41.514Z] internal/poll.runtime_pollWait(0x7ff8cee69a00, 0x72)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/netpoll.go:351 +0x85 fp=0x24b97a372b48 sp=0x24b97a372b28 pc=0x48ef85
+[2026-11-29T13:43:41.514Z] internal/poll.(*pollDesc).wait(0x24b97a205000?, 0x24b97a832000?, 0x0)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_poll_runtime.go:84 +0x27 fp=0x24b97a372b80 sp=0x24b97a372b48 pc=0x4d8a87
+[2026-11-29T13:43:41.514Z] internal/poll.(*pollDesc).waitRead(...)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_poll_runtime.go:89
+[2026-11-29T13:43:41.514Z] internal/poll.(*FD).Read(0x24b97a205000, {0x24b97a832000, 0x1000, 0x1000})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/internal/poll/fd_unix.go:170 +0x2a8 fp=0x24b97a372c18 sp=0x24b97a372b80 pc=0x4d9b08
+[2026-11-29T13:43:41.514Z] net.(*netFD).Read(0x24b97a205000, {0x24b97a832000?, 0x407adc?, 0x9ce9538?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/fd_posix.go:68 +0x25 fp=0x24b97a372c60 sp=0x24b97a372c18 pc=0x5e88c5
+[2026-11-29T13:43:41.514Z] net.(*conn).Read(0x24b97994c360, {0x24b97a832000?, 0x24b97a9bfa10?, 0x9ce47a8?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/net.go:196 +0x45 fp=0x24b97a372ca8 sp=0x24b97a372c60 pc=0x5f8385
+[2026-11-29T13:43:41.514Z] net/http.(*persistConn).Read(0x24b97a39b680, {0x24b97a832000?, 0xa83d390?, 0xab63110?})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/transport.go:2300 +0x47 fp=0x24b97a372d08 sp=0x24b97a372ca8 pc=0x8e5467
+[2026-11-29T13:43:41.514Z] bufio.(*Reader).fill(0x24b97a30cf60)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/bufio/bufio.go:113 +0x103 fp=0x24b97a372d40 sp=0x24b97a372d08 pc=0x60ffa3
+[2026-11-29T13:43:41.514Z] bufio.(*Reader).Peek(0x24b97a30cf60, 0x1)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/bufio/bufio.go:152 +0x52 fp=0x24b97a372d58 sp=0x24b97a372d40 pc=0x6100d2
+[2026-11-29T13:43:41.514Z] net/http.(*persistConn).readLoop(0x24b97a39b680)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/transport.go:2493 +0x17e fp=0x24b97a372fc8 sp=0x24b97a372d58 pc=0x8e601e
+[2026-11-29T13:43:41.514Z] net/http.(*Transport).dialConn.gowrap2()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/transport.go:2123 +0x17 fp=0x24b97a372fe0 sp=0x24b97a372fc8 pc=0x8ed8f7
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b97a372fe8 sp=0x24b97a372fe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by net/http.(*Transport).dialConn in goroutine 28
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/transport.go:2123 +0x1da5
+[2026-11-29T13:43:41.514Z] 
+[2026-11-29T13:43:41.514Z] goroutine 30 gp=0x24b97a7c8960 m=nil [select]:
+[2026-11-29T13:43:41.514Z] runtime.gopark(0x24b97a371f48?, 0x2?, 0xc0?, 0x1d?, 0x24b97a371ef4?)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/proc.go:474 +0xca fp=0x24b97a371d78 sp=0x24b97a371d58 pc=0x48fd8a
+[2026-11-29T13:43:41.514Z] runtime.selectgo(0x24b97a371f48, 0x24b97a371ef0, 0x24b97a981540?, 0x0, 0x24b97a949890?, 0x1)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/select.go:351 +0xa97 fp=0x24b97a371eb8 sp=0x24b97a371d78 pc=0x4694f7
+[2026-11-29T13:43:41.514Z] net/http.(*persistConn).writeLoop(0x24b97a39b680)
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/transport.go:2833 +0xe6 fp=0x24b97a371fc8 sp=0x24b97a371eb8 pc=0x8e7906
+[2026-11-29T13:43:41.514Z] net/http.(*Transport).dialConn.gowrap3()
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/transport.go:2124 +0x17 fp=0x24b97a371fe0 sp=0x24b97a371fc8 pc=0x8ed8b7
+[2026-11-29T13:43:41.514Z] runtime.goexit({})
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/runtime/asm_amd64.s:1264 +0x1 fp=0x24b97a371fe8 sp=0x24b97a371fe0 pc=0x4970e1
+[2026-11-29T13:43:41.514Z] created by net/http.(*Transport).dialConn in goroutine 28
+[2026-11-29T13:43:41.514Z] 	/opt/hostedtoolcache/go/1.27.3/x64/src/net/http/transport.go:2124 +0x1e05
+[2026-11-29T13:43:41.517Z] + true
+[2026-11-29T13:43:41.519Z] Post stage
+[2026-11-29T13:43:41.527Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:43:41.531Z] Archiving artifacts
+[2026-11-29T13:43:41.548Z] [Pipeline] }
+[2026-11-29T13:43:41.560Z] [Pipeline] // stage
+[2026-11-29T13:43:41.567Z] [Pipeline] stage
+[2026-11-29T13:43:41.568Z] [Pipeline] { (aura. score)
+[2026-11-29T13:43:41.585Z] [Pipeline] sh
+[2026-11-29T13:43:41.851Z] + set -euo pipefail
+[2026-11-29T13:43:41.851Z] + . .venv/bin/activate
+[2026-11-29T13:43:41.851Z] + deactivate nondestructive
+[2026-11-29T13:43:41.851Z] + [ -n  ]
+[2026-11-29T13:43:41.851Z] + [ -n  ]
+[2026-11-29T13:43:41.851Z] + hash -r
+[2026-11-29T13:43:41.851Z] + [ -n  ]
+[2026-11-29T13:43:41.851Z] + unset VIRTUAL_ENV
+[2026-11-29T13:43:41.851Z] + unset VIRTUAL_ENV_PROMPT
+[2026-11-29T13:43:41.851Z] + [ ! nondestructive = nondestructive ]
+[2026-11-29T13:43:41.851Z] + uname
+[2026-11-29T13:43:41.851Z] + export VIRTUAL_ENV=/home/jenkins/agent/workspace/aura_main/.venv
+[2026-11-29T13:43:41.851Z] + _OLD_VIRTUAL_PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:43:41.851Z] + PATH=/home/jenkins/agent/workspace/aura_main/.venv/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:43:41.851Z] + export PATH
+[2026-11-29T13:43:41.851Z] + VIRTUAL_ENV_PROMPT=.venv
+[2026-11-29T13:43:41.851Z] + export VIRTUAL_ENV_PROMPT
+[2026-11-29T13:43:41.851Z] + [ -n  ]
+[2026-11-29T13:43:41.851Z] + [ -z  ]
+[2026-11-29T13:43:41.851Z] + _OLD_VIRTUAL_PS1=$ 
+[2026-11-29T13:43:41.851Z] + PS1=(.venv) $ 
+[2026-11-29T13:43:41.851Z] + export PS1
+[2026-11-29T13:43:41.851Z] + hash -r
+[2026-11-29T13:43:41.851Z] + set +e
+[2026-11-29T13:43:41.851Z] + python scripts/aura_score.py --config aura.config.yml --junit reports/junit.xml --coverage coverage.xml --image-size reports/image_size.txt --trivy reports/trivy.json --baseline scores/last_release.json --out reports/aura_score.json
+[2026-11-29T13:43:41.851Z] aura. score  97.32
+[2026-11-29T13:43:41.851Z]   tests      100.0   (30/30)
+[2026-11-29T13:43:41.851Z]   coverage   89.27
+[2026-11-29T13:43:41.851Z]   image      100.0   (138536154 bytes)
+[2026-11-29T13:43:41.851Z]   vulns      100.0   {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'unknown': 0}
+[2026-11-29T13:43:41.851Z]   gate       first_deploy
+[2026-11-29T13:43:41.851Z]   · No baseline (first deploy). Score becomes the last ship.
+[2026-11-29T13:43:41.851Z]   wrote      reports/aura_score.json
+[2026-11-29T13:43:41.851Z] + rc=0
+[2026-11-29T13:43:41.851Z] + set -e
+[2026-11-29T13:43:41.851Z] + cat reports/aura_score.json
+[2026-11-29T13:43:41.851Z] {
+[2026-11-29T13:43:41.851Z]   "score": 97.32,
+[2026-11-29T13:43:41.851Z]   "parts": {
+[2026-11-29T13:43:41.851Z]     "tests": 100.0,
+[2026-11-29T13:43:41.851Z]     "coverage": 89.27,
+[2026-11-29T13:43:41.851Z]     "image_size": 100.0,
+[2026-11-29T13:43:41.851Z]     "vulns": 100.0
+[2026-11-29T13:43:41.851Z]   },
+[2026-11-29T13:43:41.851Z]   "inputs": {
+[2026-11-29T13:43:41.851Z]     "tests_total": 30,
+[2026-11-29T13:43:41.851Z]     "tests_passed": 30,
+[2026-11-29T13:43:41.851Z]     "coverage": 89.27,
+[2026-11-29T13:43:41.851Z]     "image_size_bytes": 138536154,
+[2026-11-29T13:43:41.851Z]     "vulns": {
+[2026-11-29T13:43:41.851Z]       "critical": 0,
+[2026-11-29T13:43:41.851Z]       "high": 0,
+[2026-11-29T13:43:41.851Z]       "medium": 0,
+[2026-11-29T13:43:41.851Z]       "low": 0,
+[2026-11-29T13:43:41.851Z]       "unknown": 0
+[2026-11-29T13:43:41.851Z]     }
+[2026-11-29T13:43:41.851Z]   },
+[2026-11-29T13:43:41.851Z]   "weights": {
+[2026-11-29T13:43:41.851Z]     "tests": 0.35,
+[2026-11-29T13:43:41.851Z]     "coverage": 0.25,
+[2026-11-29T13:43:41.851Z]     "image_size": 0.2,
+[2026-11-29T13:43:41.851Z]     "vulns": 0.2
+[2026-11-29T13:43:41.851Z]   },
+[2026-11-29T13:43:41.851Z]   "gate": "first_deploy",
+[2026-11-29T13:43:41.851Z]   "compared_to": null,
+[2026-11-29T13:43:41.851Z]   "delta": null,
+[2026-11-29T13:43:41.851Z]   "reasons": [
+[2026-11-29T13:43:41.851Z]     "No baseline (first deploy). Score becomes the last ship."
+[2026-11-29T13:43:41.851Z]   ]
+[2026-11-29T13:43:41.851Z] }
+[2026-11-29T13:43:41.851Z] + exit 0
+[2026-11-29T13:43:41.860Z] Post stage
+[2026-11-29T13:43:41.867Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:43:41.872Z] Archiving artifacts
+[2026-11-29T13:43:41.889Z] [Pipeline] }
+[2026-11-29T13:43:41.897Z] [Pipeline] // stage
+[2026-11-29T13:43:41.905Z] [Pipeline] stage
+[2026-11-29T13:43:41.906Z] [Pipeline] { (Push to registry)
+[2026-11-29T13:43:42.090Z] [Pipeline] withCredentials
+[2026-11-29T13:43:42.109Z] Masking supported pattern matches of $DOCKERHUB_TOKEN
+[2026-11-29T13:43:42.117Z] [Pipeline] {
+[2026-11-29T13:43:42.124Z] [Pipeline] sh
+[2026-11-29T13:43:42.610Z] + set -euo pipefail
+[2026-11-29T13:43:42.610Z] + echo ****
+[2026-11-29T13:43:42.610Z] + docker login -u ***REDACTED*** --password-stdin
+[2026-11-29T13:43:43.171Z] WARNING! Your password will be stored unencrypted in /home/jenkins/.docker/config.json.
+[2026-11-29T13:43:43.172Z] Configure a credential helper to remove this warning. See
+[2026-11-29T13:43:43.172Z] https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+[2026-11-29T13:43:43.172Z] 
+[2026-11-29T13:43:43.172Z] Login Succeeded
+[2026-11-29T13:43:43.172Z] + docker tag aura-api:1 ***REDACTED***/aura:1
+[2026-11-29T13:43:43.172Z] + docker tag aura-api:1 ***REDACTED***/aura:latest
+[2026-11-29T13:43:43.172Z] + docker push ***REDACTED***/aura:1
+[2026-11-29T13:43:43.172Z] The push refers to repository [docker.io/***REDACTED***/aura]
+[2026-11-29T13:43:43.427Z] 7d3c4009bd4e: Preparing
+[2026-11-29T13:43:43.427Z] f86a42de335b: Preparing
+[2026-11-29T13:43:43.427Z] 3a5e9dfb297f: Preparing
+[2026-11-29T13:43:43.427Z] 8919506d1fae: Preparing
+[2026-11-29T13:43:43.427Z] ebb43a11c8da: Preparing
+[2026-11-29T13:43:43.427Z] 084d83421e33: Preparing
+[2026-11-29T13:43:43.427Z] 1883e6af60b2: Preparing
+[2026-11-29T13:43:43.427Z] 72848163ac63: Preparing
+[2026-11-29T13:43:43.427Z] 606229031e76: Preparing
+[2026-11-29T13:43:43.427Z] 084d83421e33: Waiting
+[2026-11-29T13:43:43.427Z] 1883e6af60b2: Waiting
+[2026-11-29T13:43:43.427Z] 72848163ac63: Waiting
+[2026-11-29T13:43:43.427Z] 606229031e76: Waiting
+[2026-11-29T13:43:45.325Z] ebb43a11c8da: Pushed
+[2026-11-29T13:43:45.325Z] 7d3c4009bd4e: Pushed
+[2026-11-29T13:43:45.325Z] 3a5e9dfb297f: Pushed
+[2026-11-29T13:43:45.325Z] 8919506d1fae: Pushed
+[2026-11-29T13:43:46.254Z] f86a42de335b: Pushed
+[2026-11-29T13:43:46.254Z] 084d83421e33: Mounted from library/python
+[2026-11-29T13:43:46.254Z] 1883e6af60b2: Mounted from library/python
+[2026-11-29T13:43:46.254Z] 72848163ac63: Mounted from library/python
+[2026-11-29T13:43:46.511Z] 606229031e76: Mounted from library/python
+[2026-11-29T13:43:50.675Z] 1: digest: sha256:8aebeed8ca240b9d03abaa0f6ed047968c7204a9b7682f30de828769d598187e size: 2199
+[2026-11-29T13:43:50.676Z] + docker push ***REDACTED***/aura:latest
+[2026-11-29T13:43:50.676Z] The push refers to repository [docker.io/***REDACTED***/aura]
+[2026-11-29T13:43:50.676Z] 258418c405c0: Preparing
+[2026-11-29T13:43:50.676Z] f86a42de335b: Preparing
+[2026-11-29T13:43:50.676Z] 3a5e9dfb297f: Preparing
+[2026-11-29T13:43:50.676Z] 8919506d1fae: Preparing
+[2026-11-29T13:43:50.676Z] ebb43a11c8da: Preparing
+[2026-11-29T13:43:50.676Z] 084d83421e33: Preparing
+[2026-11-29T13:43:50.676Z] 1883e6af60b2: Preparing
+[2026-11-29T13:43:50.676Z] 72848163ac63: Preparing
+[2026-11-29T13:43:50.676Z] 606229031e76: Preparing
+[2026-11-29T13:43:50.676Z] 084d83421e33: Waiting
+[2026-11-29T13:43:50.676Z] 1883e6af60b2: Waiting
+[2026-11-29T13:43:50.676Z] 72848163ac63: Waiting
+[2026-11-29T13:43:50.676Z] 606229031e76: Waiting
+[2026-11-29T13:43:50.676Z] 258418c405c0: Layer already exists
+[2026-11-29T13:43:50.676Z] ebb43a11c8da: Layer already exists
+[2026-11-29T13:43:50.676Z] 8919506d1fae: Layer already exists
+[2026-11-29T13:43:50.676Z] 3a5e9dfb297f: Layer already exists
+[2026-11-29T13:43:50.676Z] f86a42de335b: Layer already exists
+[2026-11-29T13:43:50.676Z] 606229031e76: Layer already exists
+[2026-11-29T13:43:50.676Z] 72848163ac63: Layer already exists
+[2026-11-29T13:43:50.676Z] 084d83421e33: Layer already exists
+[2026-11-29T13:43:50.676Z] 1883e6af60b2: Layer already exists
+[2026-11-29T13:43:53.197Z] latest: digest: sha256:cbdb95234dee5c3b5ba2855964b38c44770d6dc17ff06c5a0a9a1caffa8a94ab size: 2199
+[2026-11-29T13:43:53.197Z] + docker logout
+[2026-11-29T13:43:53.197Z] Removing login credentials for https://index.docker.io/v1/
+[2026-11-29T13:43:53.207Z] [Pipeline] }
+[2026-11-29T13:43:53.221Z] [Pipeline] // withCredentials
+[2026-11-29T13:43:53.228Z] [Pipeline] }
+[2026-11-29T13:43:53.242Z] [Pipeline] // stage
+[2026-11-29T13:43:53.251Z] [Pipeline] stage
+[2026-11-29T13:43:53.252Z] [Pipeline] { (Deploy)
+[2026-11-29T13:43:53.275Z] [Pipeline] sh
+[2026-11-29T13:43:53.546Z] + set -euo pipefail
+[2026-11-29T13:43:53.546Z] + export AURA_IMAGE=aura-api:1
+[2026-11-29T13:43:53.546Z] + docker compose -f docker-compose.yml up -d --build app
+[2026-11-29T13:43:53.802Z] #0 building with "default" instance using docker driver
+[2026-11-29T13:43:53.802Z] 
+[2026-11-29T13:43:53.802Z] #1 [app internal] load build definition from Dockerfile
+[2026-11-29T13:43:53.802Z] #1 transferring dockerfile: 750B done
+[2026-11-29T13:43:53.802Z] #1 DONE 0.0s
+[2026-11-29T13:43:53.802Z] 
+[2026-11-29T13:43:53.802Z] #2 [app internal] load metadata for docker.io/library/python:3.12-slim-bookworm
+[2026-11-29T13:43:53.802Z] #2 DONE 0.0s
+[2026-11-29T13:43:53.802Z] 
+[2026-11-29T13:43:53.802Z] #3 [app internal] load .dockerignore
+[2026-11-29T13:43:53.802Z] #3 transferring context: 166B 0.0s done
+[2026-11-29T13:43:53.802Z] #3 DONE 0.0s
+[2026-11-29T13:43:53.802Z] 
+[2026-11-29T13:43:53.802Z] #4 [app 1/6] FROM docker.io/library/python:3.12-slim-bookworm
+[2026-11-29T13:43:54.060Z] #4 DONE 0.0s
+[2026-11-29T13:43:54.060Z] 
+[2026-11-29T13:43:54.060Z] #5 [app internal] load build context
+[2026-11-29T13:43:54.060Z] #5 transferring context: 14.80kB 0.0s done
+[2026-11-29T13:43:54.060Z] #5 DONE 0.1s
+[2026-11-29T13:43:54.060Z] 
+[2026-11-29T13:43:54.060Z] #6 [app 2/6] WORKDIR /app
+[2026-11-29T13:43:54.315Z] #6 DONE 0.5s
+[2026-11-29T13:43:54.569Z] 
+[2026-11-29T13:43:54.569Z] #7 [app 3/6] RUN adduser --disabled-password --gecos "" --uid 10001 appuser
+[2026-11-29T13:43:54.569Z] #7 0.263 Adding user `appuser' ...
+[2026-11-29T13:43:54.569Z] #7 0.263 Adding new group `appuser' (10001) ...
+[2026-11-29T13:43:54.823Z] #7 0.272 Adding new user `appuser' (10001) with group `appuser (10001)' ...
+[2026-11-29T13:43:54.824Z] #7 0.282 Creating home directory `/home/appuser' ...
+[2026-11-29T13:43:54.824Z] #7 0.282 Copying files from `/etc/skel' ...
+[2026-11-29T13:43:54.824Z] #7 0.291 Adding new user `appuser' to supplemental / extra groups `users' ...
+[2026-11-29T13:43:54.824Z] #7 0.291 Adding user `appuser' to group `users' ...
+[2026-11-29T13:43:54.824Z] #7 DONE 0.3s
+[2026-11-29T13:43:54.824Z] 
+[2026-11-29T13:43:54.824Z] #8 [app 4/6] COPY requirements.txt .
+[2026-11-29T13:43:54.824Z] #8 DONE 0.0s
+[2026-11-29T13:43:54.824Z] 
+[2026-11-29T13:43:54.824Z] #9 [app 5/6] RUN pip install --no-cache-dir -r requirements.txt
+[2026-11-29T13:43:56.186Z] #9 1.509 Collecting fastapi==0.119.1 (from -r requirements.txt (line 1))
+[2026-11-29T13:43:56.186Z] #9 1.565   Downloading fastapi-0.119.1-py3-none-any.whl.metadata (28 kB)
+[2026-11-29T13:43:56.186Z] #9 1.598 Collecting uvicorn==0.38.0 (from -r requirements.txt (line 2))
+[2026-11-29T13:43:56.439Z] #9 1.608   Downloading uvicorn-0.38.0-py3-none-any.whl.metadata (6.8 kB)
+[2026-11-29T13:43:56.439Z] #9 1.694 Collecting pydantic==2.12.5 (from -r requirements.txt (line 3))
+[2026-11-29T13:43:56.439Z] #9 1.703   Downloading pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+[2026-11-29T13:43:56.439Z] #9 1.756 Collecting starlette<0.49.0,>=0.40.0 (from fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:56.439Z] #9 1.765   Downloading starlette-0.48.0-py3-none-any.whl.metadata (6.3 kB)
+[2026-11-29T13:43:56.439Z] #9 1.800 Collecting typing-extensions>=4.8.0 (from fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:56.439Z] #9 1.809   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[2026-11-29T13:43:56.439Z] #9 1.828 Collecting click>=7.0 (from uvicorn==0.38.0->-r requirements.txt (line 2))
+[2026-11-29T13:43:56.692Z] #9 1.838   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:43:56.692Z] #9 1.851 Collecting h11>=0.8 (from uvicorn==0.38.0->-r requirements.txt (line 2))
+[2026-11-29T13:43:56.693Z] #9 1.860   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+[2026-11-29T13:43:56.693Z] #9 1.874 Collecting annotated-types>=0.6.0 (from pydantic==2.12.5->-r requirements.txt (line 3))
+[2026-11-29T13:43:56.693Z] #9 1.884   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+[2026-11-29T13:43:56.947Z] #9 2.381 Collecting pydantic-core==2.41.5 (from pydantic==2.12.5->-r requirements.txt (line 3))
+[2026-11-29T13:43:57.203Z] #9 2.391   Downloading pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+[2026-11-29T13:43:57.203Z] #9 2.408 Collecting typing-inspection>=0.4.2 (from pydantic==2.12.5->-r requirements.txt (line 3))
+[2026-11-29T13:43:57.203Z] #9 2.417   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:43:57.203Z] #9 2.440 Collecting anyio<5,>=3.6.2 (from starlette<0.49.0,>=0.40.0->fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:57.203Z] #9 2.449   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+[2026-11-29T13:43:57.203Z] #9 2.470 Collecting idna>=2.8 (from anyio<5,>=3.6.2->starlette<0.49.0,>=0.40.0->fastapi==0.119.1->-r requirements.txt (line 1))
+[2026-11-29T13:43:57.203Z] #9 2.480   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+[2026-11-29T13:43:57.203Z] #9 2.496 Downloading fastapi-0.119.1-py3-none-any.whl (108 kB)
+[2026-11-29T13:43:57.203Z] #9 2.506 Downloading uvicorn-0.38.0-py3-none-any.whl (68 kB)
+[2026-11-29T13:43:57.203Z] #9 2.515 Downloading pydantic-2.12.5-py3-none-any.whl (463 kB)
+[2026-11-29T13:43:57.203Z] #9 2.532 Downloading pydantic_core-2.41.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+[2026-11-29T13:43:57.203Z] #9 2.547    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 173.8 MB/s eta 0:00:00
+[2026-11-29T13:43:57.203Z] #9 2.555 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+[2026-11-29T13:43:57.203Z] #9 2.564 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+[2026-11-29T13:43:57.203Z] #9 2.573 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+[2026-11-29T13:43:57.203Z] #9 2.582 Downloading starlette-0.48.0-py3-none-any.whl (73 kB)
+[2026-11-29T13:43:57.203Z] #9 2.592 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[2026-11-29T13:43:57.203Z] #9 2.601 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+[2026-11-29T13:43:57.459Z] #9 2.610 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+[2026-11-29T13:43:57.459Z] #9 2.619 Downloading idna-3.20-py3-none-any.whl (69 kB)
+[2026-11-29T13:43:57.459Z] #9 2.661 Installing collected packages: typing-extensions, idna, h11, click, annotated-types, uvicorn, typing-inspection, pydantic-core, anyio, starlette, pydantic, fastapi
+[2026-11-29T13:43:58.383Z] #9 3.662 Successfully installed annotated-types-0.8.0 anyio-4.16.0 click-8.5.1 fastapi-0.119.1 h11-0.16.0 idna-3.20 pydantic-2.12.5 pydantic-core-2.41.5 starlette-0.48.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.38.0
+[2026-11-29T13:43:58.383Z] #9 3.662 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[2026-11-29T13:43:58.383Z] #9 DONE 3.8s
+[2026-11-29T13:43:58.638Z] 
+[2026-11-29T13:43:58.638Z] #10 [app 6/6] COPY app ./app
+[2026-11-29T13:43:58.638Z] #10 DONE 0.0s
+[2026-11-29T13:43:58.638Z] 
+[2026-11-29T13:43:58.638Z] #11 [app] exporting to image
+[2026-11-29T13:43:58.638Z] #11 exporting layers 0.1s done
+[2026-11-29T13:43:58.638Z] #11 writing image sha256:e236363e44cd512132f5b1ac97bbc3d5ec1d31aee4178f7e3f8a22919b9e65ee done
+[2026-11-29T13:43:58.638Z] #11 naming to docker.io/library/aura-api:1 done
+[2026-11-29T13:43:58.638Z] #11 DONE 0.1s
+[2026-11-29T13:43:58.638Z] 
+[2026-11-29T13:43:58.638Z] #12 [app] resolving provenance for metadata file
+[2026-11-29T13:43:58.638Z] #12 DONE 0.0s
+[2026-11-29T13:43:58.638Z]  app  Built
+[2026-11-29T13:43:58.638Z]  Network aura_default  Creating
+[2026-11-29T13:43:58.638Z]  Network aura_default  Created
+[2026-11-29T13:43:58.638Z]  Container aura-app-1  Creating
+[2026-11-29T13:43:58.638Z]  Container aura-app-1  Created
+[2026-11-29T13:43:58.638Z]  Container aura-app-1  Starting
+[2026-11-29T13:43:58.893Z]  Container aura-app-1  Started
+[2026-11-29T13:43:58.900Z] [Pipeline] }
+[2026-11-29T13:43:58.913Z] [Pipeline] // stage
+[2026-11-29T13:43:58.925Z] [Pipeline] stage
+[2026-11-29T13:43:58.928Z] [Pipeline] { (Health check)
+[2026-11-29T13:43:58.951Z] [Pipeline] sh
+[2026-11-29T13:43:59.249Z] + bash scripts/healthcheck.sh
+[2026-11-29T13:43:59.249Z] health check: http://172.17.0.1:8000/health
+[2026-11-29T13:43:59.249Z] curl: (7) Failed to connect to 172.17.0.1 port 8000 after 0 ms: Could not connect to server
+[2026-11-29T13:43:59.249Z] Traceback (most recent call last):
+[2026-11-29T13:43:59.249Z]   File "<string>", line 1, in <module>
+[2026-11-29T13:43:59.249Z]     import sys,json; d=json.load(sys.stdin); raise SystemExit(0 if d.get("status")=="ok" else 1)
+[2026-11-29T13:43:59.249Z]                        ~~~~~~~~~^^^^^^^^^^^
+[2026-11-29T13:43:59.249Z]   File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+[2026-11-29T13:43:59.249Z]     return loads(fp.read(),
+[2026-11-29T13:43:59.249Z]         cls=cls, object_hook=object_hook,
+[2026-11-29T13:43:59.249Z]         parse_float=parse_float, parse_int=parse_int,
+[2026-11-29T13:43:59.249Z]         parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+[2026-11-29T13:43:59.249Z]   File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+[2026-11-29T13:43:59.249Z]     return _default_decoder.decode(s)
+[2026-11-29T13:43:59.249Z]            ~~~~~~~~~~~~~~~~~~~~~~~^^^
+[2026-11-29T13:43:59.249Z]   File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+[2026-11-29T13:43:59.249Z]     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+[2026-11-29T13:43:59.249Z]                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+[2026-11-29T13:43:59.249Z]   File "/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+[2026-11-29T13:43:59.249Z]     raise JSONDecodeError("Expecting value", s, err.value) from None
+[2026-11-29T13:43:59.249Z] json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[2026-11-29T13:43:59.249Z] health check: not ready (try 1/20)
+[2026-11-29T13:44:02.507Z] health check: ok (try 2)
+[2026-11-29T13:44:02.514Z] [Pipeline] }
+[2026-11-29T13:44:02.525Z] [Pipeline] // stage
+[2026-11-29T13:44:02.535Z] [Pipeline] stage
+[2026-11-29T13:44:02.536Z] [Pipeline] { (Declarative: Post Actions)
+[2026-11-29T13:44:02.549Z] [Pipeline] echo
+[2026-11-29T13:44:02.551Z] aura. build 1 finished with status SUCCESS
+[2026-11-29T13:44:02.563Z] [Pipeline] sh
+[2026-11-29T13:44:02.830Z] + set -euo pipefail
+[2026-11-29T13:44:02.830Z] + [ -f reports/aura_score.json ]
+[2026-11-29T13:44:02.830Z] + . .venv/bin/activate
+[2026-11-29T13:44:02.830Z] + python scripts/aura_score.py --config aura.config.yml --junit reports/junit.xml --coverage coverage.xml --image-size reports/image_size.txt --trivy reports/trivy.json --baseline scores/last_release.json --out reports/aura_score.json --write-baseline
+[2026-11-29T13:44:02.830Z] aura. score  97.32
+[2026-11-29T13:44:02.830Z]   tests      100.0   (30/30)
+[2026-11-29T13:44:02.830Z]   coverage   89.27
+[2026-11-29T13:44:02.830Z]   image      100.0   (138536154 bytes)
+[2026-11-29T13:44:02.830Z]   vulns      100.0   {'critical': 0, 'high': 0, 'medium': 0, 'low': 0, 'unknown': 0}
+[2026-11-29T13:44:02.830Z]   gate       first_deploy
+[2026-11-29T13:44:02.830Z]   · No baseline (first deploy). Score becomes the last ship.
+[2026-11-29T13:44:02.830Z]   wrote      reports/aura_score.json
+[2026-11-29T13:44:02.830Z]   baseline   scores/last_release.json
+[2026-11-29T13:44:02.830Z] + echo Baseline updated at scores/last_release.json (archive this file on the controller).
+[2026-11-29T13:44:02.830Z] Baseline updated at scores/last_release.json (archive this file on the controller).
+[2026-11-29T13:44:02.840Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:44:02.845Z] Archiving artifacts
+[2026-11-29T13:44:02.859Z] [Pipeline] sh
+[2026-11-29T13:44:03.124Z] + rm -rf .venv
+[2026-11-29T13:44:03.136Z] [Pipeline] }
+[2026-11-29T13:44:03.146Z] [Pipeline] // stage
+[2026-11-29T13:44:03.149Z] [Pipeline] }
+[2026-11-29T13:44:03.159Z] [Pipeline] // timeout
+[2026-11-29T13:44:03.163Z] [Pipeline] }
+[2026-11-29T13:44:03.164Z] 
+[2026-11-29T13:44:03.175Z] [Pipeline] // ansiColor
+[2026-11-29T13:44:03.178Z] [Pipeline] }
+[2026-11-29T13:44:03.186Z] [Pipeline] // timestamps
+[2026-11-29T13:44:03.190Z] [Pipeline] }
+[2026-11-29T13:44:03.199Z] [Pipeline] // withEnv
+[2026-11-29T13:44:03.203Z] [Pipeline] }
+[2026-11-29T13:44:03.210Z] [Pipeline] // withEnv
+[2026-11-29T13:44:03.213Z] [Pipeline] }
+[2026-11-29T13:44:03.223Z] [Pipeline] // node
+[2026-11-29T13:44:03.228Z] [Pipeline] End of Pipeline
+[2026-11-29T13:44:03.246Z] Finished: SUCCESS

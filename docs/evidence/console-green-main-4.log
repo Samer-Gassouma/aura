@@ -1,0 +1,585 @@
+[2026-11-29T13:52:33.566Z] Branch indexing
+[2026-11-29T13:52:33.567Z]  > git rev-parse --resolve-git-dir /var/jenkins_home/caches/git-2d93ab5564c1ca24d29d6e84e436c272/.git # timeout=10
+[2026-11-29T13:52:33.572Z] Setting origin to https://github.com/Samer-Gassouma/aura.git
+[2026-11-29T13:52:33.572Z]  > git config remote.origin.url https://github.com/Samer-Gassouma/aura.git # timeout=10
+[2026-11-29T13:52:33.575Z] Fetching origin...
+[2026-11-29T13:52:33.575Z] Fetching upstream changes from origin
+[2026-11-29T13:52:33.575Z]  > git --version # timeout=10
+[2026-11-29T13:52:33.578Z]  > git --version # 'git version 2.47.3'
+[2026-11-29T13:52:33.578Z]  > git config --get remote.origin.url # timeout=10
+[2026-11-29T13:52:33.580Z]  > git fetch --no-tags --force --progress -- origin +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-11-29T13:52:35.273Z] Seen branch in repository origin/demo/worse-score
+[2026-11-29T13:52:35.273Z] Seen branch in repository origin/main
+[2026-11-29T13:52:35.273Z] Seen 2 remote branches
+[2026-11-29T13:52:37.043Z] Obtained Jenkinsfile from 5abb7640d67d91b49857e520bbea6035678e59f9
+[2026-11-29T13:52:37.108Z] [Pipeline] Start of Pipeline
+[2026-11-29T13:52:37.199Z] [Pipeline] node
+[2026-11-29T13:52:37.204Z] Running on docker-agent in /home/jenkins/agent/workspace/aura_main
+[2026-11-29T13:52:37.213Z] [Pipeline] {
+[2026-11-29T13:52:37.225Z] [Pipeline] stage
+[2026-11-29T13:52:37.227Z] [Pipeline] { (Declarative: Checkout SCM)
+[2026-11-29T13:52:37.239Z] [Pipeline] checkout
+[2026-11-29T13:52:37.245Z] The recommended git tool is: git
+[2026-11-29T13:52:37.249Z] No credentials specified
+[2026-11-29T13:52:37.253Z] Fetching changes from the remote Git repository
+[2026-11-29T13:52:37.260Z] Fetching without tags
+[2026-11-29T13:52:37.250Z]  > git rev-parse --resolve-git-dir /home/jenkins/agent/workspace/aura_main/.git # timeout=10
+[2026-11-29T13:52:37.257Z]  > git config remote.origin.url https://github.com/Samer-Gassouma/aura.git # timeout=10
+[2026-11-29T13:52:37.262Z] Fetching upstream changes from https://github.com/Samer-Gassouma/aura.git
+[2026-11-29T13:52:37.262Z]  > git --version # timeout=10
+[2026-11-29T13:52:37.264Z]  > git --version # 'git version 2.47.3'
+[2026-11-29T13:52:37.264Z]  > git fetch --no-tags --force --progress -- https://github.com/Samer-Gassouma/aura.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-11-29T13:52:39.645Z] Checking out Revision 5abb7640d67d91b49857e520bbea6035678e59f9 (main)
+[2026-11-29T13:52:39.657Z] Commit message: "fix: do not treat a crashed Trivy run as a perfect vuln score"
+[2026-11-29T13:52:39.647Z]  > git config core.sparsecheckout # timeout=10
+[2026-11-29T13:52:39.649Z]  > git checkout -f 5abb7640d67d91b49857e520bbea6035678e59f9 # timeout=10
+[2026-11-29T13:52:39.658Z]  > git rev-list --no-walk ff768f18e226821d0efbf86f595aa2a7c0c9cbea # timeout=10
+[2026-11-29T13:52:39.675Z] [Pipeline] }
+[2026-11-29T13:52:39.684Z] [Pipeline] // stage
+[2026-11-29T13:52:39.693Z] [Pipeline] withEnv
+[2026-11-29T13:52:39.695Z] [Pipeline] {
+[2026-11-29T13:52:39.710Z] [Pipeline] withEnv
+[2026-11-29T13:52:39.711Z] [Pipeline] {
+[2026-11-29T13:52:39.718Z] [Pipeline] timestamps
+[2026-11-29T13:52:39.719Z] The timestamps step is unnecessary when timestamps are enabled for all Pipeline builds.
+[2026-11-29T13:52:39.720Z] [Pipeline] {
+[2026-11-29T13:52:39.728Z] [Pipeline] ansiColor
+[2026-11-29T13:52:39.729Z] [Pipeline] {
+[2026-11-29T13:52:39.730Z] 
+[2026-11-29T13:52:39.738Z] [Pipeline] timeout
+[2026-11-29T13:52:39.738Z] Timeout set to expire in 45 min
+[2026-11-29T13:52:39.739Z] [Pipeline] {
+[2026-11-29T13:52:39.751Z] [Pipeline] stage
+[2026-11-29T13:52:39.752Z] [Pipeline] { (Checkout)
+[2026-11-29T13:52:39.773Z] [Pipeline] checkout
+[2026-11-29T13:52:39.777Z] The recommended git tool is: git
+[2026-11-29T13:52:39.780Z] No credentials specified
+[2026-11-29T13:52:39.783Z] Fetching changes from the remote Git repository
+[2026-11-29T13:52:39.789Z] Fetching without tags
+[2026-11-29T13:52:39.781Z]  > git rev-parse --resolve-git-dir /home/jenkins/agent/workspace/aura_main/.git # timeout=10
+[2026-11-29T13:52:39.786Z]  > git config remote.origin.url https://github.com/Samer-Gassouma/aura.git # timeout=10
+[2026-11-29T13:52:39.790Z] Fetching upstream changes from https://github.com/Samer-Gassouma/aura.git
+[2026-11-29T13:52:39.790Z]  > git --version # timeout=10
+[2026-11-29T13:52:39.792Z]  > git --version # 'git version 2.47.3'
+[2026-11-29T13:52:39.792Z]  > git fetch --no-tags --force --progress -- https://github.com/Samer-Gassouma/aura.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-11-29T13:52:41.530Z] Checking out Revision 5abb7640d67d91b49857e520bbea6035678e59f9 (main)
+[2026-11-29T13:52:41.541Z] Commit message: "fix: do not treat a crashed Trivy run as a perfect vuln score"
+[2026-11-29T13:52:41.553Z] [Pipeline] sh
+[2026-11-29T13:52:41.819Z] + mkdir -p reports scores
+[2026-11-29T13:52:41.531Z]  > git config core.sparsecheckout # timeout=10
+[2026-11-29T13:52:41.534Z]  > git checkout -f 5abb7640d67d91b49857e520bbea6035678e59f9 # timeout=10
+[2026-11-29T13:52:41.833Z] [Pipeline] sh
+[2026-11-29T13:52:42.100Z] + git rev-parse --short HEAD
+[2026-11-29T13:52:42.100Z] + tee reports/revision.txt
+[2026-11-29T13:52:42.100Z] 5abb764
+[2026-11-29T13:52:42.108Z] [Pipeline] script
+[2026-11-29T13:52:42.113Z] [Pipeline] {
+[2026-11-29T13:52:42.123Z] [Pipeline] fileExists
+[2026-11-29T13:52:42.132Z] [Pipeline] }
+[2026-11-29T13:52:42.141Z] [Pipeline] // script
+[2026-11-29T13:52:42.145Z] [Pipeline] }
+[2026-11-29T13:52:42.154Z] [Pipeline] // stage
+[2026-11-29T13:52:42.162Z] [Pipeline] stage
+[2026-11-29T13:52:42.163Z] [Pipeline] { (Build & test)
+[2026-11-29T13:52:42.176Z] [Pipeline] sh
+[2026-11-29T13:52:42.444Z] + set -euo pipefail
+[2026-11-29T13:52:42.444Z] + python3 -m venv .venv
+[2026-11-29T13:52:44.331Z] + . .venv/bin/activate
+[2026-11-29T13:52:44.331Z] + deactivate nondestructive
+[2026-11-29T13:52:44.331Z] + [ -n  ]
+[2026-11-29T13:52:44.331Z] + [ -n  ]
+[2026-11-29T13:52:44.331Z] + hash -r
+[2026-11-29T13:52:44.331Z] + [ -n  ]
+[2026-11-29T13:52:44.331Z] + unset VIRTUAL_ENV
+[2026-11-29T13:52:44.331Z] + unset VIRTUAL_ENV_PROMPT
+[2026-11-29T13:52:44.331Z] + [ ! nondestructive = nondestructive ]
+[2026-11-29T13:52:44.331Z] + uname
+[2026-11-29T13:52:44.331Z] + export VIRTUAL_ENV=/home/jenkins/agent/workspace/aura_main/.venv
+[2026-11-29T13:52:44.331Z] + _OLD_VIRTUAL_PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:52:44.331Z] + PATH=/home/jenkins/agent/workspace/aura_main/.venv/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:52:44.331Z] + export PATH
+[2026-11-29T13:52:44.331Z] + VIRTUAL_ENV_PROMPT=.venv
+[2026-11-29T13:52:44.331Z] + export VIRTUAL_ENV_PROMPT
+[2026-11-29T13:52:44.331Z] + [ -n  ]
+[2026-11-29T13:52:44.331Z] + [ -z  ]
+[2026-11-29T13:52:44.331Z] + _OLD_VIRTUAL_PS1=$ 
+[2026-11-29T13:52:44.331Z] + PS1=(.venv) $ 
+[2026-11-29T13:52:44.331Z] + export PS1
+[2026-11-29T13:52:44.331Z] + hash -r
+[2026-11-29T13:52:44.331Z] + pip install -U pip
+[2026-11-29T13:52:44.331Z] Requirement already satisfied: pip in ./.venv/lib/python3.13/site-packages (25.1.1)
+[2026-11-29T13:52:44.331Z] Collecting pip
+[2026-11-29T13:52:44.331Z]   Using cached pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+[2026-11-29T13:52:44.331Z] Using cached pip-26.3-py3-none-any.whl (2.0 MB)
+[2026-11-29T13:52:44.331Z] Installing collected packages: pip
+[2026-11-29T13:52:44.331Z]   Attempting uninstall: pip
+[2026-11-29T13:52:44.331Z]     Found existing installation: pip 25.1.1
+[2026-11-29T13:52:44.331Z]     Uninstalling pip-25.1.1:
+[2026-11-29T13:52:44.331Z]       Successfully uninstalled pip-25.1.1
+[2026-11-29T13:52:45.257Z] Successfully installed pip-26.3
+[2026-11-29T13:52:45.258Z] + pip install -r requirements-dev.txt
+[2026-11-29T13:52:45.258Z] Collecting fastapi==0.119.1 (from -r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 1))
+[2026-11-29T13:52:45.258Z]   Using cached fastapi-0.119.1-py3-none-any.whl.metadata (28 kB)
+[2026-11-29T13:52:45.258Z] Collecting uvicorn==0.38.0 (from -r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 2))
+[2026-11-29T13:52:45.514Z]   Using cached uvicorn-0.38.0-py3-none-any.whl.metadata (6.8 kB)
+[2026-11-29T13:52:45.514Z] Collecting pydantic==2.12.5 (from -r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:52:45.514Z]   Using cached pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+[2026-11-29T13:52:45.514Z] Collecting pytest==9.0.1 (from -r requirements-dev.txt (line 2))
+[2026-11-29T13:52:45.514Z]   Using cached pytest-9.0.1-py3-none-any.whl.metadata (7.6 kB)
+[2026-11-29T13:52:45.514Z] Collecting pytest-cov==7.0.0 (from -r requirements-dev.txt (line 3))
+[2026-11-29T13:52:45.514Z]   Using cached pytest_cov-7.0.0-py3-none-any.whl.metadata (31 kB)
+[2026-11-29T13:52:45.514Z] Collecting httpx==0.28.1 (from -r requirements-dev.txt (line 4))
+[2026-11-29T13:52:45.514Z]   Using cached httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+[2026-11-29T13:52:45.514Z] Collecting PyYAML==6.0.3 (from -r requirements-dev.txt (line 5))
+[2026-11-29T13:52:45.514Z]   Using cached pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+[2026-11-29T13:52:45.514Z] Collecting starlette<0.49.0,>=0.40.0 (from fastapi==0.119.1->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 1))
+[2026-11-29T13:52:45.514Z]   Using cached starlette-0.48.0-py3-none-any.whl.metadata (6.3 kB)
+[2026-11-29T13:52:45.514Z] Collecting typing-extensions>=4.8.0 (from fastapi==0.119.1->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 1))
+[2026-11-29T13:52:45.514Z]   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[2026-11-29T13:52:45.514Z] Collecting annotated-types>=0.6.0 (from pydantic==2.12.5->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:52:45.514Z]   Using cached annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+[2026-11-29T13:52:46.075Z] Collecting pydantic-core==2.41.5 (from pydantic==2.12.5->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:52:46.075Z]   Using cached pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+[2026-11-29T13:52:46.075Z] Collecting typing-inspection>=0.4.2 (from pydantic==2.12.5->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 3))
+[2026-11-29T13:52:46.075Z]   Using cached typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:52:46.075Z] Collecting click>=7.0 (from uvicorn==0.38.0->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 2))
+[2026-11-29T13:52:46.075Z]   Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+[2026-11-29T13:52:46.075Z] Collecting h11>=0.8 (from uvicorn==0.38.0->-r /home/jenkins/agent/workspace/aura_main/requirements.txt (line 2))
+[2026-11-29T13:52:46.075Z]   Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+[2026-11-29T13:52:46.075Z] Collecting iniconfig>=1.0.1 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:52:46.075Z]   Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+[2026-11-29T13:52:46.075Z] Collecting packaging>=22 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:52:46.075Z]   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+[2026-11-29T13:52:46.075Z] Collecting pluggy<2,>=1.5 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:52:46.075Z]   Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+[2026-11-29T13:52:46.075Z] Collecting pygments>=2.7.2 (from pytest==9.0.1->-r requirements-dev.txt (line 2))
+[2026-11-29T13:52:46.075Z]   Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+[2026-11-29T13:52:46.331Z] Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov==7.0.0->-r requirements-dev.txt (line 3))
+[2026-11-29T13:52:46.331Z]   Using cached coverage-7.17.5-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.3 kB)
+[2026-11-29T13:52:46.331Z] Collecting anyio (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:52:46.331Z]   Using cached anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+[2026-11-29T13:52:46.331Z] Collecting certifi (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:52:46.331Z]   Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+[2026-11-29T13:52:46.331Z] Collecting httpcore==1.* (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:52:46.331Z]   Using cached httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+[2026-11-29T13:52:46.331Z] Collecting idna (from httpx==0.28.1->-r requirements-dev.txt (line 4))
+[2026-11-29T13:52:46.331Z]   Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+[2026-11-29T13:52:46.331Z] Using cached fastapi-0.119.1-py3-none-any.whl (108 kB)
+[2026-11-29T13:52:46.331Z] Using cached pydantic-2.12.5-py3-none-any.whl (463 kB)
+[2026-11-29T13:52:46.331Z] Using cached uvicorn-0.38.0-py3-none-any.whl (68 kB)
+[2026-11-29T13:52:46.331Z] Using cached pytest-9.0.1-py3-none-any.whl (373 kB)
+[2026-11-29T13:52:46.331Z] Using cached pytest_cov-7.0.0-py3-none-any.whl (22 kB)
+[2026-11-29T13:52:46.331Z] Using cached httpx-0.28.1-py3-none-any.whl (73 kB)
+[2026-11-29T13:52:46.331Z] Using cached pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (801 kB)
+[2026-11-29T13:52:46.331Z] Using cached pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+[2026-11-29T13:52:46.331Z] Using cached httpcore-1.0.9-py3-none-any.whl (78 kB)
+[2026-11-29T13:52:46.331Z] Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+[2026-11-29T13:52:46.331Z] Using cached starlette-0.48.0-py3-none-any.whl (73 kB)
+[2026-11-29T13:52:46.331Z] Using cached anyio-4.16.0-py3-none-any.whl (134 kB)
+[2026-11-29T13:52:46.331Z] Using cached annotated_types-0.8.0-py3-none-any.whl (13 kB)
+[2026-11-29T13:52:46.331Z] Using cached click-8.5.1-py3-none-any.whl (126 kB)
+[2026-11-29T13:52:46.331Z] Using cached coverage-7.17.5-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (264 kB)
+[2026-11-29T13:52:46.331Z] Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+[2026-11-29T13:52:46.331Z] Using cached idna-3.20-py3-none-any.whl (69 kB)
+[2026-11-29T13:52:46.331Z] Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+[2026-11-29T13:52:46.331Z] Using cached packaging-26.4-py3-none-any.whl (140 kB)
+[2026-11-29T13:52:46.331Z] Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+[2026-11-29T13:52:46.331Z] Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[2026-11-29T13:52:46.331Z] Using cached typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+[2026-11-29T13:52:46.331Z] Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+[2026-11-29T13:52:46.331Z] Installing collected packages: typing-extensions, PyYAML, pygments, pluggy, packaging, iniconfig, idna, h11, coverage, click, certifi, annotated-types, uvicorn, typing-inspection, pytest, pydantic-core, httpcore, anyio, starlette, pytest-cov, pydantic, httpx, fastapi
+[2026-11-29T13:52:48.225Z] 
+[2026-11-29T13:52:48.225Z] Successfully installed PyYAML-6.0.3 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 coverage-7.17.5 fastapi-0.119.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.20 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pydantic-2.12.5 pydantic-core-2.41.5 pygments-2.21.0 pytest-9.0.1 pytest-cov-7.0.0 starlette-0.48.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.38.0
+[2026-11-29T13:52:48.225Z] + pytest --cov=app --cov=scorecard --cov-report=xml:coverage.xml --cov-report=term --junitxml=reports/junit.xml
+[2026-11-29T13:52:49.447Z] ..............................                                           [100%]
+[2026-11-29T13:52:49.447Z] =============================== warnings summary ===============================
+[2026-11-29T13:52:49.447Z] .venv/lib/python3.13/site-packages/starlette/testclient.py:51
+[2026-11-29T13:52:49.447Z]   /home/jenkins/agent/workspace/aura_main/.venv/lib/python3.13/site-packages/starlette/testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+[2026-11-29T13:52:49.447Z]     _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+[2026-11-29T13:52:49.447Z] 
+[2026-11-29T13:52:49.447Z] -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[2026-11-29T13:52:49.447Z] ================================ tests coverage ================================
+[2026-11-29T13:52:49.447Z] _______________ coverage: platform linux, python 3.13.5-final-0 ________________
+[2026-11-29T13:52:49.447Z] 
+[2026-11-29T13:52:49.447Z] Name                    Stmts   Miss  Cover   Missing
+[2026-11-29T13:52:49.447Z] -----------------------------------------------------
+[2026-11-29T13:52:49.447Z] app/__init__.py             1      0   100%
+[2026-11-29T13:52:49.447Z] app/grades.py              38      1    97%   42
+[2026-11-29T13:52:49.447Z] app/main.py                51      2    96%   115-116
+[2026-11-29T13:52:49.447Z] scorecard/__init__.py       1      0   100%
+[2026-11-29T13:52:49.447Z] scorecard/compute.py      142     22    85%   43, 47, 65-67, 78, 87, 92, 94, 96, 103, 110, 117, 125, 131, 164-168, 188, 194
+[2026-11-29T13:52:49.447Z] -----------------------------------------------------
+[2026-11-29T13:52:49.447Z] TOTAL                     233     25    89%
+[2026-11-29T13:52:49.447Z] Coverage XML written to file coverage.xml
+[2026-11-29T13:52:49.447Z] 30 passed, 1 warning in 0.62s
+[2026-11-29T13:52:49.462Z] Post stage
+[2026-11-29T13:52:49.507Z] [Pipeline] junit
+[2026-11-29T13:52:49.516Z] Recording test results
+[2026-11-29T13:52:49.559Z] [Checks API] No suitable checks publisher found.
+[2026-11-29T13:52:49.567Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:52:49.582Z] Archiving artifacts
+[2026-11-29T13:52:49.601Z] [Pipeline] }
+[2026-11-29T13:52:49.617Z] [Pipeline] // stage
+[2026-11-29T13:52:49.629Z] [Pipeline] stage
+[2026-11-29T13:52:49.630Z] [Pipeline] { (Docker image)
+[2026-11-29T13:52:49.648Z] [Pipeline] sh
+[2026-11-29T13:52:49.917Z] + set -euo pipefail
+[2026-11-29T13:52:49.918Z] + docker build -t aura-api:4 -t ***REDACTED***/aura:4 -t ***REDACTED***/aura:latest .
+[2026-11-29T13:52:49.918Z] DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+[2026-11-29T13:52:49.918Z]             Install the buildx component to build images with BuildKit:
+[2026-11-29T13:52:49.918Z]             https://docs.docker.com/go/buildx/
+[2026-11-29T13:52:49.918Z] 
+[2026-11-29T13:52:49.918Z] Sending build context to Docker daemon  84.48kB[2026-11-29T13:52:49.918Z] 
+[2026-11-29T13:52:49.918Z] Step 1/11 : FROM python:3.12-slim-bookworm
+[2026-11-29T13:52:49.918Z]  ---> f4a31709c79e
+[2026-11-29T13:52:49.918Z] Step 2/11 : ENV PYTHONDONTWRITEBYTECODE=1     PYTHONUNBUFFERED=1     PIP_NO_CACHE_DIR=1     PIP_DISABLE_PIP_VERSION_CHECK=1
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> f3376bc09c75
+[2026-11-29T13:52:49.918Z] Step 3/11 : WORKDIR /app
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 792c10d4a8b1
+[2026-11-29T13:52:49.918Z] Step 4/11 : RUN adduser --disabled-password --gecos "" --uid 10001 appuser
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 9092f426a3cd
+[2026-11-29T13:52:49.918Z] Step 5/11 : COPY requirements.txt .
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 0defc5df08a2
+[2026-11-29T13:52:49.918Z] Step 6/11 : RUN pip install --no-cache-dir -r requirements.txt
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 2f5fd8f1531c
+[2026-11-29T13:52:49.918Z] Step 7/11 : COPY app ./app
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 7b44d7f3167d
+[2026-11-29T13:52:49.918Z] Step 8/11 : USER appuser
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 18d872ff8e26
+[2026-11-29T13:52:49.918Z] Step 9/11 : EXPOSE 8000
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 4c95cbf6d954
+[2026-11-29T13:52:49.918Z] Step 10/11 : HEALTHCHECK --interval=15s --timeout=3s --start-period=10s --retries=3   CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 2026d4da1949
+[2026-11-29T13:52:49.918Z] Step 11/11 : CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+[2026-11-29T13:52:49.918Z]  ---> Using cache
+[2026-11-29T13:52:49.918Z]  ---> 25e9214ee680
+[2026-11-29T13:52:49.918Z] Successfully built 25e9214ee680
+[2026-11-29T13:52:49.918Z] Successfully tagged aura-api:4
+[2026-11-29T13:52:49.918Z] Successfully tagged ***REDACTED***/aura:4
+[2026-11-29T13:52:49.918Z] Successfully tagged ***REDACTED***/aura:latest
+[2026-11-29T13:52:49.918Z] + docker image inspect aura-api:4 --format {{.Size}}
+[2026-11-29T13:52:49.918Z] + tee reports/image_size.txt
+[2026-11-29T13:52:49.918Z] 138536154
+[2026-11-29T13:52:49.924Z] [Pipeline] }
+[2026-11-29T13:52:49.937Z] [Pipeline] // stage
+[2026-11-29T13:52:49.944Z] [Pipeline] stage
+[2026-11-29T13:52:49.949Z] [Pipeline] { (Trivy scan)
+[2026-11-29T13:52:49.964Z] [Pipeline] sh
+[2026-11-29T13:52:50.231Z] + set -euo pipefail
+[2026-11-29T13:52:50.231Z] + command -v trivy
+[2026-11-29T13:52:50.231Z] + export TRIVY_CACHE_DIR=/home/jenkins/agent/workspace/aura_main/.trivy-cache-4
+[2026-11-29T13:52:50.231Z] + mkdir -p /home/jenkins/agent/workspace/aura_main/.trivy-cache-4
+[2026-11-29T13:52:50.231Z] + set +e
+[2026-11-29T13:52:50.231Z] + trivy image --format json --output reports/trivy.json --severity CRITICAL,HIGH,MEDIUM,LOW aura-api:4
+[2026-11-29T13:52:50.231Z] 2026-11-29T13:52:50Z	INFO	[vulndb] Need to update DB
+[2026-11-29T13:52:50.231Z] 2026-11-29T13:52:50Z	INFO	[vulndb] Downloading vulnerability DB...
+[2026-11-29T13:52:50.231Z] 2026-11-29T13:52:50Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+[2026-11-29T13:53:02.586Z] 33.49 MiB / 138.86 MiB [-------------->_____________________________________________] 24.12% ? p/s ?89.54 MiB / 138.86 MiB [-------------------------------------->_____________________] 64.48% ? p/s ?138.86 MiB / 138.86 MiB [--------------------------------------------------------->] 100.00% ? p/s ?138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 175.50 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 175.50 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 175.50 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 164.18 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 164.18 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 164.18 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 153.59 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 153.59 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 153.59 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 143.68 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 143.68 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 143.68 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 134.41 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 134.41 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 134.41 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 125.74 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 125.74 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 125.74 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 117.62 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 117.62 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 117.62 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 110.04 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 110.04 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 110.04 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 102.94 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 102.94 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------->] 100.00% 102.94 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 96.30 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 96.30 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 96.30 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 90.08 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 90.08 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 90.08 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 84.27 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 84.27 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 84.27 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 78.83 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 78.83 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 78.83 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 73.75 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 73.75 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 73.75 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 68.99 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 68.99 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 68.99 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 64.54 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 64.54 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 64.54 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 60.38 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 60.38 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 60.38 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 56.48 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [-------------------------------------------->] 100.00% 56.48 MiB p/s ETA 0s138.86 MiB / 138.86 MiB [------------------------------------------------] 100.00% 12.53 MiB p/s 11s2026-11-29T13:53:02Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+[2026-11-29T13:53:02.586Z] 2026-11-29T13:53:02Z	INFO	[vuln] Vulnerability scanning is enabled
+[2026-11-29T13:53:02.586Z] 2026-11-29T13:53:02Z	INFO	[secret] Secret scanning is enabled
+[2026-11-29T13:53:02.586Z] 2026-11-29T13:53:02Z	INFO	[secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+[2026-11-29T13:53:02.586Z] 2026-11-29T13:53:02Z	INFO	[secret] Please see https://trivy.dev/docs/v0.76/guide/scanner/secret#recommendation for faster secret detection
+[2026-11-29T13:53:03.959Z] 2026-11-29T13:53:03Z	INFO	[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.
+[2026-11-29T13:53:03.959Z] 2026-11-29T13:53:03Z	INFO	Detected OS	family="debian" version="12.15"
+[2026-11-29T13:53:03.959Z] 2026-11-29T13:53:03Z	INFO	[debian] Detecting vulnerabilities...	os_version="12" pkg_num=105
+[2026-11-29T13:53:03.959Z] 2026-11-29T13:53:03Z	INFO	Number of language-specific files	num=1
+[2026-11-29T13:53:03.959Z] 2026-11-29T13:53:03Z	INFO	[python-pkg] Detecting vulnerabilities...
+[2026-11-29T13:53:03.959Z] 2026-11-29T13:53:03Z	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.
+[2026-11-29T13:53:03.959Z] + rc=0
+[2026-11-29T13:53:03.959Z] + set -e
+[2026-11-29T13:53:03.959Z] + [ 0 -ne 0 ]
+[2026-11-29T13:53:03.959Z] + [ ! -s reports/trivy.json ]
+[2026-11-29T13:53:03.959Z] + python3 -c import json,sys; json.load(open(sys.argv[1])) reports/trivy.json
+[2026-11-29T13:53:03.963Z] Post stage
+[2026-11-29T13:53:03.970Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:53:03.975Z] Archiving artifacts
+[2026-11-29T13:53:04.021Z] [Pipeline] }
+[2026-11-29T13:53:04.032Z] [Pipeline] // stage
+[2026-11-29T13:53:04.040Z] [Pipeline] stage
+[2026-11-29T13:53:04.042Z] [Pipeline] { (aura. score)
+[2026-11-29T13:53:04.054Z] [Pipeline] sh
+[2026-11-29T13:53:04.321Z] + set -euo pipefail
+[2026-11-29T13:53:04.321Z] + . .venv/bin/activate
+[2026-11-29T13:53:04.321Z] + deactivate nondestructive
+[2026-11-29T13:53:04.321Z] + [ -n  ]
+[2026-11-29T13:53:04.321Z] + [ -n  ]
+[2026-11-29T13:53:04.321Z] + hash -r
+[2026-11-29T13:53:04.321Z] + [ -n  ]
+[2026-11-29T13:53:04.321Z] + unset VIRTUAL_ENV
+[2026-11-29T13:53:04.321Z] + unset VIRTUAL_ENV_PROMPT
+[2026-11-29T13:53:04.321Z] + [ ! nondestructive = nondestructive ]
+[2026-11-29T13:53:04.321Z] + uname
+[2026-11-29T13:53:04.321Z] + export VIRTUAL_ENV=/home/jenkins/agent/workspace/aura_main/.venv
+[2026-11-29T13:53:04.321Z] + _OLD_VIRTUAL_PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:53:04.321Z] + PATH=/home/jenkins/agent/workspace/aura_main/.venv/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+[2026-11-29T13:53:04.321Z] + export PATH
+[2026-11-29T13:53:04.321Z] + VIRTUAL_ENV_PROMPT=.venv
+[2026-11-29T13:53:04.321Z] + export VIRTUAL_ENV_PROMPT
+[2026-11-29T13:53:04.321Z] + [ -n  ]
+[2026-11-29T13:53:04.321Z] + [ -z  ]
+[2026-11-29T13:53:04.321Z] + _OLD_VIRTUAL_PS1=$ 
+[2026-11-29T13:53:04.321Z] + PS1=(.venv) $ 
+[2026-11-29T13:53:04.321Z] + export PS1
+[2026-11-29T13:53:04.321Z] + hash -r
+[2026-11-29T13:53:04.321Z] + set +e
+[2026-11-29T13:53:04.321Z] + python scripts/aura_score.py --config aura.config.yml --junit reports/junit.xml --coverage coverage.xml --image-size reports/image_size.txt --trivy reports/trivy.json --baseline scores/last_release.json --out reports/aura_score.json
+[2026-11-29T13:53:04.321Z] aura. score  77.32
+[2026-11-29T13:53:04.321Z]   tests      100.0   (30/30)
+[2026-11-29T13:53:04.321Z]   coverage   89.27
+[2026-11-29T13:53:04.321Z]   image      100.0   (138536154 bytes)
+[2026-11-29T13:53:04.321Z]   vulns      0.0   {'critical': 2, 'high': 103, 'medium': 155, 'low': 120, 'unknown': 0}
+[2026-11-29T13:53:04.321Z]   gate       pass   last ship 77.32  delta +0.00
+[2026-11-29T13:53:04.321Z]   · Aura holds or improved versus last ship.
+[2026-11-29T13:53:04.321Z]   wrote      reports/aura_score.json
+[2026-11-29T13:53:04.321Z] + rc=0
+[2026-11-29T13:53:04.321Z] + set -e
+[2026-11-29T13:53:04.321Z] + cat reports/aura_score.json
+[2026-11-29T13:53:04.321Z] {
+[2026-11-29T13:53:04.321Z]   "score": 77.32,
+[2026-11-29T13:53:04.321Z]   "parts": {
+[2026-11-29T13:53:04.321Z]     "tests": 100.0,
+[2026-11-29T13:53:04.321Z]     "coverage": 89.27,
+[2026-11-29T13:53:04.321Z]     "image_size": 100.0,
+[2026-11-29T13:53:04.321Z]     "vulns": 0.0
+[2026-11-29T13:53:04.321Z]   },
+[2026-11-29T13:53:04.321Z]   "inputs": {
+[2026-11-29T13:53:04.321Z]     "tests_total": 30,
+[2026-11-29T13:53:04.321Z]     "tests_passed": 30,
+[2026-11-29T13:53:04.321Z]     "coverage": 89.27,
+[2026-11-29T13:53:04.321Z]     "image_size_bytes": 138536154,
+[2026-11-29T13:53:04.321Z]     "vulns": {
+[2026-11-29T13:53:04.321Z]       "critical": 2,
+[2026-11-29T13:53:04.321Z]       "high": 103,
+[2026-11-29T13:53:04.321Z]       "medium": 155,
+[2026-11-29T13:53:04.321Z]       "low": 120,
+[2026-11-29T13:53:04.321Z]       "unknown": 0
+[2026-11-29T13:53:04.321Z]     }
+[2026-11-29T13:53:04.321Z]   },
+[2026-11-29T13:53:04.321Z]   "weights": {
+[2026-11-29T13:53:04.321Z]     "tests": 0.35,
+[2026-11-29T13:53:04.321Z]     "coverage": 0.25,
+[2026-11-29T13:53:04.321Z]     "image_size": 0.2,
+[2026-11-29T13:53:04.321Z]     "vulns": 0.2
+[2026-11-29T13:53:04.321Z]   },
+[2026-11-29T13:53:04.321Z]   "gate": "pass",
+[2026-11-29T13:53:04.321Z]   "compared_to": 77.32,
+[2026-11-29T13:53:04.321Z]   "delta": 0.0,
+[2026-11-29T13:53:04.321Z]   "reasons": [
+[2026-11-29T13:53:04.321Z]     "Aura holds or improved versus last ship."
+[2026-11-29T13:53:04.321Z]   ]
+[2026-11-29T13:53:04.321Z] }
+[2026-11-29T13:53:04.321Z] + exit 0
+[2026-11-29T13:53:04.325Z] Post stage
+[2026-11-29T13:53:04.333Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:53:04.336Z] Archiving artifacts
+[2026-11-29T13:53:04.348Z] [Pipeline] }
+[2026-11-29T13:53:04.356Z] [Pipeline] // stage
+[2026-11-29T13:53:04.362Z] [Pipeline] stage
+[2026-11-29T13:53:04.364Z] [Pipeline] { (Deploy)
+[2026-11-29T13:53:04.395Z] [Pipeline] sh
+[2026-11-29T13:53:04.662Z] + set -euo pipefail
+[2026-11-29T13:53:04.662Z] + export AURA_IMAGE=aura-api:4
+[2026-11-29T13:53:04.662Z] + docker compose -f docker-compose.yml up -d --build --force-recreate app
+[2026-11-29T13:53:04.919Z] #0 building with "default" instance using docker driver
+[2026-11-29T13:53:04.919Z] 
+[2026-11-29T13:53:04.919Z] #1 [app internal] load build definition from Dockerfile
+[2026-11-29T13:53:04.919Z] #1 transferring dockerfile: 750B 0.0s done
+[2026-11-29T13:53:04.919Z] #1 DONE 0.0s
+[2026-11-29T13:53:04.919Z] 
+[2026-11-29T13:53:04.919Z] #2 [app internal] load metadata for docker.io/library/python:3.12-slim-bookworm
+[2026-11-29T13:53:04.919Z] #2 DONE 0.0s
+[2026-11-29T13:53:04.919Z] 
+[2026-11-29T13:53:04.919Z] #3 [app internal] load .dockerignore
+[2026-11-29T13:53:04.919Z] #3 transferring context: 166B 0.0s done
+[2026-11-29T13:53:04.919Z] #3 DONE 0.0s
+[2026-11-29T13:53:04.919Z] 
+[2026-11-29T13:53:04.919Z] #4 [app internal] load build context
+[2026-11-29T13:53:04.919Z] #4 DONE 0.0s
+[2026-11-29T13:53:04.919Z] 
+[2026-11-29T13:53:04.919Z] #5 [app 1/6] FROM docker.io/library/python:3.12-slim-bookworm
+[2026-11-29T13:53:04.919Z] #5 DONE 0.0s
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #4 [app internal] load build context
+[2026-11-29T13:53:05.174Z] #4 transferring context: 367B 0.0s done
+[2026-11-29T13:53:05.174Z] #4 DONE 0.0s
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #6 [app 4/6] COPY requirements.txt .
+[2026-11-29T13:53:05.174Z] #6 CACHED
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #7 [app 5/6] RUN pip install --no-cache-dir -r requirements.txt
+[2026-11-29T13:53:05.174Z] #7 CACHED
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #8 [app 2/6] WORKDIR /app
+[2026-11-29T13:53:05.174Z] #8 CACHED
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #9 [app 3/6] RUN adduser --disabled-password --gecos "" --uid 10001 appuser
+[2026-11-29T13:53:05.174Z] #9 CACHED
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #10 [app 6/6] COPY app ./app
+[2026-11-29T13:53:05.174Z] #10 CACHED
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #11 [app] exporting to image
+[2026-11-29T13:53:05.174Z] #11 exporting layers done
+[2026-11-29T13:53:05.174Z] #11 writing image sha256:e236363e44cd512132f5b1ac97bbc3d5ec1d31aee4178f7e3f8a22919b9e65ee done
+[2026-11-29T13:53:05.174Z] #11 naming to docker.io/library/aura-api:4 done
+[2026-11-29T13:53:05.174Z] #11 DONE 0.0s
+[2026-11-29T13:53:05.174Z] 
+[2026-11-29T13:53:05.174Z] #12 [app] resolving provenance for metadata file
+[2026-11-29T13:53:05.174Z] #12 DONE 0.1s
+[2026-11-29T13:53:05.174Z]  app  Built
+[2026-11-29T13:53:05.174Z]  Container aura-app-1  Recreate
+[2026-11-29T13:53:06.099Z]  Container aura-app-1  Recreated
+[2026-11-29T13:53:06.099Z]  Container aura-app-1  Starting
+[2026-11-29T13:53:06.099Z]  Container aura-app-1  Started
+[2026-11-29T13:53:06.104Z] [Pipeline] }
+[2026-11-29T13:53:06.115Z] [Pipeline] // stage
+[2026-11-29T13:53:06.125Z] [Pipeline] stage
+[2026-11-29T13:53:06.127Z] [Pipeline] { (Health check)
+[2026-11-29T13:53:06.155Z] [Pipeline] sh
+[2026-11-29T13:53:06.422Z] + bash scripts/healthcheck.sh
+[2026-11-29T13:53:06.422Z] health check: http://172.17.0.1:8000/health
+[2026-11-29T13:53:06.422Z] curl: (7) Failed to connect to 172.17.0.1 port 8000 after 0 ms: Could not connect to server
+[2026-11-29T13:53:06.422Z] Traceback (most recent call last):
+[2026-11-29T13:53:06.422Z]   File "<string>", line 1, in <module>
+[2026-11-29T13:53:06.422Z]     import sys,json; d=json.load(sys.stdin); raise SystemExit(0 if d.get("status")=="ok" else 1)
+[2026-11-29T13:53:06.422Z]                        ~~~~~~~~~^^^^^^^^^^^
+[2026-11-29T13:53:06.422Z]   File "/usr/lib/python3.13/json/__init__.py", line 293, in load
+[2026-11-29T13:53:06.422Z]     return loads(fp.read(),
+[2026-11-29T13:53:06.422Z]         cls=cls, object_hook=object_hook,
+[2026-11-29T13:53:06.422Z]         parse_float=parse_float, parse_int=parse_int,
+[2026-11-29T13:53:06.422Z]         parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+[2026-11-29T13:53:06.422Z]   File "/usr/lib/python3.13/json/__init__.py", line 346, in loads
+[2026-11-29T13:53:06.422Z]     return _default_decoder.decode(s)
+[2026-11-29T13:53:06.422Z]            ~~~~~~~~~~~~~~~~~~~~~~~^^^
+[2026-11-29T13:53:06.422Z]   File "/usr/lib/python3.13/json/decoder.py", line 345, in decode
+[2026-11-29T13:53:06.422Z]     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+[2026-11-29T13:53:06.422Z]                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+[2026-11-29T13:53:06.422Z]   File "/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+[2026-11-29T13:53:06.422Z]     raise JSONDecodeError("Expecting value", s, err.value) from None
+[2026-11-29T13:53:06.422Z] json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[2026-11-29T13:53:06.422Z] health check: not ready (try 1/20)
+[2026-11-29T13:53:09.687Z] health check: ok (try 2)
+[2026-11-29T13:53:09.693Z] [Pipeline] }
+[2026-11-29T13:53:09.704Z] [Pipeline] // stage
+[2026-11-29T13:53:09.711Z] [Pipeline] stage
+[2026-11-29T13:53:09.712Z] [Pipeline] { (Push to registry)
+[2026-11-29T13:53:09.747Z] [Pipeline] withCredentials
+[2026-11-29T13:53:09.751Z] Masking supported pattern matches of $DOCKERHUB_TOKEN
+[2026-11-29T13:53:09.755Z] [Pipeline] {
+[2026-11-29T13:53:09.762Z] [Pipeline] sh
+[2026-11-29T13:53:10.028Z] + set -euo pipefail
+[2026-11-29T13:53:10.028Z] + + echo ****
+[2026-11-29T13:53:10.028Z] docker login -u ***REDACTED*** --password-stdin
+[2026-11-29T13:53:10.589Z] WARNING! Your password will be stored unencrypted in /home/jenkins/.docker/config.json.
+[2026-11-29T13:53:10.589Z] Configure a credential helper to remove this warning. See
+[2026-11-29T13:53:10.589Z] https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+[2026-11-29T13:53:10.589Z] 
+[2026-11-29T13:53:10.589Z] Login Succeeded
+[2026-11-29T13:53:10.589Z] + docker tag aura-api:4 ***REDACTED***/aura:4
+[2026-11-29T13:53:10.589Z] + docker tag aura-api:4 ***REDACTED***/aura:latest
+[2026-11-29T13:53:10.589Z] + docker push ***REDACTED***/aura:4
+[2026-11-29T13:53:10.589Z] The push refers to repository [docker.io/***REDACTED***/aura]
+[2026-11-29T13:53:10.589Z] 7f3f3ba23725: Preparing
+[2026-11-29T13:53:10.589Z] 6d78c63f8208: Preparing
+[2026-11-29T13:53:10.589Z] 0d6aae00724a: Preparing
+[2026-11-29T13:53:10.589Z] 5531f2d89728: Preparing
+[2026-11-29T13:53:10.589Z] 73ba3f13fdba: Preparing
+[2026-11-29T13:53:10.589Z] 084d83421e33: Preparing
+[2026-11-29T13:53:10.589Z] 1883e6af60b2: Preparing
+[2026-11-29T13:53:10.589Z] 72848163ac63: Preparing
+[2026-11-29T13:53:10.589Z] 606229031e76: Preparing
+[2026-11-29T13:53:10.589Z] 084d83421e33: Waiting
+[2026-11-29T13:53:10.589Z] 1883e6af60b2: Waiting
+[2026-11-29T13:53:10.589Z] 72848163ac63: Waiting
+[2026-11-29T13:53:10.589Z] 606229031e76: Waiting
+[2026-11-29T13:53:12.478Z] 7f3f3ba23725: Pushed
+[2026-11-29T13:53:12.478Z] 73ba3f13fdba: Pushed
+[2026-11-29T13:53:12.478Z] 0d6aae00724a: Pushed
+[2026-11-29T13:53:12.478Z] 5531f2d89728: Pushed
+[2026-11-29T13:53:12.478Z] 1883e6af60b2: Layer already exists
+[2026-11-29T13:53:12.736Z] 084d83421e33: Layer already exists
+[2026-11-29T13:53:12.736Z] 72848163ac63: Layer already exists
+[2026-11-29T13:53:12.736Z] 606229031e76: Layer already exists
+[2026-11-29T13:53:13.298Z] 6d78c63f8208: Pushed
+[2026-11-29T13:53:17.476Z] 4: digest: sha256:6df16799f116cf57d41d12d432338d580b9b3967eb6178b649b594e4ee73e158 size: 2199
+[2026-11-29T13:53:17.476Z] + docker push ***REDACTED***/aura:latest
+[2026-11-29T13:53:17.476Z] The push refers to repository [docker.io/***REDACTED***/aura]
+[2026-11-29T13:53:17.476Z] 7f3f3ba23725: Preparing
+[2026-11-29T13:53:17.476Z] 6d78c63f8208: Preparing
+[2026-11-29T13:53:17.476Z] 0d6aae00724a: Preparing
+[2026-11-29T13:53:17.476Z] 5531f2d89728: Preparing
+[2026-11-29T13:53:17.476Z] 73ba3f13fdba: Preparing
+[2026-11-29T13:53:17.476Z] 084d83421e33: Preparing
+[2026-11-29T13:53:17.476Z] 1883e6af60b2: Preparing
+[2026-11-29T13:53:17.476Z] 72848163ac63: Preparing
+[2026-11-29T13:53:17.476Z] 606229031e76: Preparing
+[2026-11-29T13:53:17.476Z] 084d83421e33: Waiting
+[2026-11-29T13:53:17.476Z] 1883e6af60b2: Waiting
+[2026-11-29T13:53:17.476Z] 72848163ac63: Waiting
+[2026-11-29T13:53:17.476Z] 606229031e76: Waiting
+[2026-11-29T13:53:17.476Z] 0d6aae00724a: Layer already exists
+[2026-11-29T13:53:17.476Z] 6d78c63f8208: Layer already exists
+[2026-11-29T13:53:17.476Z] 73ba3f13fdba: Layer already exists
+[2026-11-29T13:53:17.476Z] 7f3f3ba23725: Layer already exists
+[2026-11-29T13:53:17.476Z] 5531f2d89728: Layer already exists
+[2026-11-29T13:53:17.476Z] 084d83421e33: Layer already exists
+[2026-11-29T13:53:17.476Z] 72848163ac63: Layer already exists
+[2026-11-29T13:53:17.476Z] 1883e6af60b2: Layer already exists
+[2026-11-29T13:53:17.476Z] 606229031e76: Layer already exists
+[2026-11-29T13:53:19.363Z] latest: digest: sha256:6df16799f116cf57d41d12d432338d580b9b3967eb6178b649b594e4ee73e158 size: 2199
+[2026-11-29T13:53:19.363Z] + docker logout
+[2026-11-29T13:53:19.363Z] Removing login credentials for https://index.docker.io/v1/
+[2026-11-29T13:53:19.371Z] [Pipeline] }
+[2026-11-29T13:53:19.381Z] [Pipeline] // withCredentials
+[2026-11-29T13:53:19.387Z] [Pipeline] }
+[2026-11-29T13:53:19.398Z] [Pipeline] // stage
+[2026-11-29T13:53:19.406Z] [Pipeline] stage
+[2026-11-29T13:53:19.407Z] [Pipeline] { (Declarative: Post Actions)
+[2026-11-29T13:53:19.431Z] [Pipeline] echo
+[2026-11-29T13:53:19.433Z] aura. build 4 finished with status SUCCESS
+[2026-11-29T13:53:19.441Z] [Pipeline] sh
+[2026-11-29T13:53:19.709Z] + set -euo pipefail
+[2026-11-29T13:53:19.709Z] + [ -f reports/aura_score.json ]
+[2026-11-29T13:53:19.709Z] + . .venv/bin/activate
+[2026-11-29T13:53:19.709Z] + python scripts/aura_score.py --config aura.config.yml --junit reports/junit.xml --coverage coverage.xml --image-size reports/image_size.txt --trivy reports/trivy.json --baseline scores/last_release.json --out reports/aura_score.json --write-baseline
+[2026-11-29T13:53:19.709Z] aura. score  77.32
+[2026-11-29T13:53:19.709Z]   tests      100.0   (30/30)
+[2026-11-29T13:53:19.709Z]   coverage   89.27
+[2026-11-29T13:53:19.709Z]   image      100.0   (138536154 bytes)
+[2026-11-29T13:53:19.709Z]   vulns      0.0   {'critical': 2, 'high': 103, 'medium': 155, 'low': 120, 'unknown': 0}
+[2026-11-29T13:53:19.709Z]   gate       pass   last ship 77.32  delta +0.00
+[2026-11-29T13:53:19.709Z]   · Aura holds or improved versus last ship.
+[2026-11-29T13:53:19.709Z]   wrote      reports/aura_score.json
+[2026-11-29T13:53:19.709Z]   baseline   scores/last_release.json
+[2026-11-29T13:53:19.709Z] + echo Baseline updated at scores/last_release.json (archive this file on the controller).
+[2026-11-29T13:53:19.709Z] Baseline updated at scores/last_release.json (archive this file on the controller).
+[2026-11-29T13:53:19.718Z] [Pipeline] archiveArtifacts
+[2026-11-29T13:53:19.721Z] Archiving artifacts
+[2026-11-29T13:53:19.734Z] [Pipeline] sh
+[2026-11-29T13:53:20.000Z] + rm -rf .venv
+[2026-11-29T13:53:20.009Z] [Pipeline] }
+[2026-11-29T13:53:20.022Z] [Pipeline] // stage
+[2026-11-29T13:53:20.029Z] [Pipeline] }
+[2026-11-29T13:53:20.041Z] [Pipeline] // timeout
+[2026-11-29T13:53:20.048Z] [Pipeline] }
+[2026-11-29T13:53:20.050Z] 
+[2026-11-29T13:53:20.063Z] [Pipeline] // ansiColor
+[2026-11-29T13:53:20.068Z] [Pipeline] }
+[2026-11-29T13:53:20.080Z] [Pipeline] // timestamps
+[2026-11-29T13:53:20.086Z] [Pipeline] }
+[2026-11-29T13:53:20.095Z] [Pipeline] // withEnv
+[2026-11-29T13:53:20.099Z] [Pipeline] }
+[2026-11-29T13:53:20.108Z] [Pipeline] // withEnv
+[2026-11-29T13:53:20.112Z] [Pipeline] }
+[2026-11-29T13:53:20.122Z] [Pipeline] // node
+[2026-11-29T13:53:20.125Z] [Pipeline] End of Pipeline
+[2026-11-29T13:53:20.141Z] Finished: SUCCESS

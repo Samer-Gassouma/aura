@@ -1,0 +1,57 @@
+{
+  "captured_at": "2026-11-29 15:08:01 Europe/Rome",
+  "instant": {
+    "aura_up": [
+      {
+        "metric": {
+          "__name__": "aura_up",
+          "instance": "app:8000",
+          "job": "aura-api"
+        },
+        "value": [
+          1795961281.321,
+          "1"
+        ]
+      }
+    ],
+    "aura_http_requests_total": [
+      {
+        "metric": {
+          "__name__": "aura_http_requests_total",
+          "instance": "app:8000",
+          "job": "aura-api"
+        },
+        "value": [
+          1795961281.321,
+          "119"
+        ]
+      }
+    ],
+    "aura_averages_computed_total": [
+      {
+        "metric": {
+          "__name__": "aura_averages_computed_total",
+          "instance": "app:8000",
+          "job": "aura-api"
+        },
+        "value": [
+          1795961281.322,
+          "0"
+        ]
+      }
+    ],
+    "aura_uptime_seconds": [
+      {
+        "metric": {
+          "__name__": "aura_uptime_seconds",
+          "instance": "app:8000",
+          "job": "aura-api"
+        },
+        "value": [
+          1795961281.323,
+          "880"
+        ]
+      }
+    ]
+  }
+}

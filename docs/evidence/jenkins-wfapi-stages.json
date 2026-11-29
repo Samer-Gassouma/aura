@@ -1,0 +1,238 @@
+[
+  {
+    "path": "main",
+    "number": 4,
+    "caption": "green #4",
+    "status": "SUCCESS",
+    "durationMillis": 46571,
+    "stages": [
+      {
+        "name": "Declarative: Checkout SCM",
+        "status": "SUCCESS",
+        "durationMillis": 2457
+      },
+      {
+        "name": "Checkout",
+        "status": "SUCCESS",
+        "durationMillis": 2402
+      },
+      {
+        "name": "Build & test",
+        "status": "SUCCESS",
+        "durationMillis": 7454
+      },
+      {
+        "name": "Docker image",
+        "status": "SUCCESS",
+        "durationMillis": 306
+      },
+      {
+        "name": "Trivy scan",
+        "status": "SUCCESS",
+        "durationMillis": 14086
+      },
+      {
+        "name": "aura. score",
+        "status": "SUCCESS",
+        "durationMillis": 316
+      },
+      {
+        "name": "Deploy",
+        "status": "SUCCESS",
+        "durationMillis": 1752
+      },
+      {
+        "name": "Health check",
+        "status": "SUCCESS",
+        "durationMillis": 3578
+      },
+      {
+        "name": "Push to registry",
+        "status": "SUCCESS",
+        "durationMillis": 9685
+      },
+      {
+        "name": "Declarative: Post Actions",
+        "status": "SUCCESS",
+        "durationMillis": 614
+      }
+    ]
+  },
+  {
+    "path": "main",
+    "number": 1,
+    "caption": "green #1",
+    "status": "SUCCESS",
+    "durationMillis": 69720,
+    "stages": [
+      {
+        "name": "Declarative: Checkout SCM",
+        "status": "SUCCESS",
+        "durationMillis": 8534
+      },
+      {
+        "name": "Checkout",
+        "status": "SUCCESS",
+        "durationMillis": 2718
+      },
+      {
+        "name": "Build & test",
+        "status": "SUCCESS",
+        "durationMillis": 9344
+      },
+      {
+        "name": "Docker image",
+        "status": "SUCCESS",
+        "durationMillis": 7457
+      },
+      {
+        "name": "Trivy scan",
+        "status": "SUCCESS",
+        "durationMillis": 13036
+      },
+      {
+        "name": "aura. score",
+        "status": "SUCCESS",
+        "durationMillis": 329
+      },
+      {
+        "name": "Push to registry",
+        "status": "SUCCESS",
+        "durationMillis": 11335
+      },
+      {
+        "name": "Deploy",
+        "status": "SUCCESS",
+        "durationMillis": 5661
+      },
+      {
+        "name": "Health check",
+        "status": "SUCCESS",
+        "durationMillis": 3597
+      },
+      {
+        "name": "Declarative: Post Actions",
+        "status": "SUCCESS",
+        "durationMillis": 610
+      }
+    ]
+  },
+  {
+    "path": "main",
+    "number": 3,
+    "caption": "gate fail #3",
+    "status": "FAILED",
+    "durationMillis": 26903,
+    "stages": [
+      {
+        "name": "Declarative: Checkout SCM",
+        "status": "SUCCESS",
+        "durationMillis": 2767
+      },
+      {
+        "name": "Checkout",
+        "status": "SUCCESS",
+        "durationMillis": 2629
+      },
+      {
+        "name": "Build & test",
+        "status": "SUCCESS",
+        "durationMillis": 8010
+      },
+      {
+        "name": "Docker image",
+        "status": "SUCCESS",
+        "durationMillis": 303
+      },
+      {
+        "name": "Trivy scan",
+        "status": "SUCCESS",
+        "durationMillis": 1761
+      },
+      {
+        "name": "aura. score",
+        "status": "FAILED",
+        "durationMillis": 328
+      },
+      {
+        "name": "Deploy",
+        "status": "FAILED",
+        "durationMillis": 26
+      },
+      {
+        "name": "Health check",
+        "status": "FAILED",
+        "durationMillis": 24
+      },
+      {
+        "name": "Push to registry",
+        "status": "FAILED",
+        "durationMillis": 22
+      },
+      {
+        "name": "Declarative: Post Actions",
+        "status": "SUCCESS",
+        "durationMillis": 623
+      }
+    ]
+  },
+  {
+    "path": "demo%252Fworse-score",
+    "number": 1,
+    "caption": "worse-score #1",
+    "status": "FAILED",
+    "durationMillis": 28154,
+    "stages": [
+      {
+        "name": "Declarative: Checkout SCM",
+        "status": "SUCCESS",
+        "durationMillis": 4080
+      },
+      {
+        "name": "Checkout",
+        "status": "SUCCESS",
+        "durationMillis": 2455
+      },
+      {
+        "name": "Build & test",
+        "status": "SUCCESS",
+        "durationMillis": 7952
+      },
+      {
+        "name": "Docker image",
+        "status": "SUCCESS",
+        "durationMillis": 552
+      },
+      {
+        "name": "Trivy scan",
+        "status": "SUCCESS",
+        "durationMillis": 1747
+      },
+      {
+        "name": "aura. score",
+        "status": "FAILED",
+        "durationMillis": 324
+      },
+      {
+        "name": "Push to registry",
+        "status": "FAILED",
+        "durationMillis": 29
+      },
+      {
+        "name": "Deploy",
+        "status": "FAILED",
+        "durationMillis": 22
+      },
+      {
+        "name": "Health check",
+        "status": "FAILED",
+        "durationMillis": 26
+      },
+      {
+        "name": "Declarative: Post Actions",
+        "status": "SUCCESS",
+        "durationMillis": 603
+      }
+    ]
+  }
+]

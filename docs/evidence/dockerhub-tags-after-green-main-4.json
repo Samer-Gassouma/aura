@@ -1,0 +1,29 @@
+{
+  "count": 3,
+  "tags": [
+    {
+      "name": "latest",
+      "last_updated": "2026-11-29T13:53:17.913851Z",
+      "full_size": 50363509,
+      "digest": "sha256:6df16799f116cf57d41d12d432338d580b9b3967eb6178b649b594e4ee73e158"
+    },
+    {
+      "name": "4",
+      "last_updated": "2026-11-29T13:53:15.339421Z",
+      "full_size": 50363509,
+      "digest": "sha256:6df16799f116cf57d41d12d432338d580b9b3967eb6178b649b594e4ee73e158"
+    },
+    {
+      "name": "2",
+      "last_updated": "2026-11-29T13:43:50.037933Z",
+      "full_size": 50363532,
+      "digest": "sha256:cbdb95234dee5c3b5ba2855964b38c44770d6dc17ff06c5a0a9a1caffa8a94ab"
+    },
+    {
+      "name": "1",
+      "last_updated": "2026-11-29T13:43:48.610905Z",
+      "full_size": 50363522,
+      "digest": "sha256:8aebeed8ca240b9d03abaa0f6ed047968c7204a9b7682f30de828769d598187e"
+    }
+  ]
+}

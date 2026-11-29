@@ -26,7 +26,7 @@ services:
       - "8080:8080"
       - "50000:50000"
     environment:
-      CASC_JENKINS_CONFIG: /var/jenkins_home/casc.yaml
+      CASC_JENKINS_CONFIG: /usr/share/jenkins/casc.yaml
       JAVA_OPTS: "-Djenkins.install.runSetupWizard=false"
       JENKINS_ADMIN_ID: ${JENKINS_ADMIN_ID:-admin}
       JENKINS_ADMIN_PASSWORD: ${JENKINS_ADMIN_PASSWORD:-aura}
@@ -34,7 +34,6 @@ services:
       DOCKERHUB_TOKEN: ${DOCKERHUB_TOKEN:-}
     volumes:
       - jenkins_home:/var/jenkins_home
-      - ./casc.yaml:/var/jenkins_home/casc.yaml:ro
     restart: unless-stopped
 
   agent:

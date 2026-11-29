@@ -21,7 +21,7 @@ RUN curl -fsSL "https://download.docker.com/linux/static/stable/x86_64/docker-${
     && ln -sf /usr/libexec/docker/cli-plugins/docker-compose /usr/local/bin/docker-compose
 
 # Trivy for the image-scan stage
-ARG TRIVY_VERSION=0.67.2
+ARG TRIVY_VERSION=0.76.2
 RUN curl -fsSL "https://github.com/aquasecurity/trivy/releases/download/v${TRIVY_VERSION}/trivy_${TRIVY_VERSION}_Linux-64bit.tar.gz" \
       | tar -xz -C /usr/local/bin trivy
 

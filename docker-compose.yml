@@ -19,10 +19,11 @@ services:
       start_period: 10s
 
   prometheus:
-    image: prom/prometheus:v3.5.0
+    build:
+      context: ./monitoring
+      dockerfile: prometheus.Dockerfile
+    image: aura-prometheus:local
     profiles: ["observe"]
-    volumes:
-      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
     ports:
       - "9090:9090"
     depends_on:
@@ -31,7 +32,10 @@ services:
     restart: unless-stopped
 
   grafana:
-    image: grafana/grafana:12.2.0
+    build:
+      context: ./monitoring
+      dockerfile: grafana.Dockerfile
+    image: aura-grafana:local
     profiles: ["observe"]
     ports:
       - "3000:3000"
@@ -41,10 +45,6 @@ services:
       GF_USERS_ALLOW_SIGN_UP: "false"
       GF_AUTH_ANONYMOUS_ENABLED: "true"
       GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
-    volumes:
-      - ./monitoring/grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro
-      - ./monitoring/grafana/provisioning/dashboards:/etc/grafana/provisioning/dashboards:ro
-      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
     depends_on:
       - prometheus
     restart: unless-stopped

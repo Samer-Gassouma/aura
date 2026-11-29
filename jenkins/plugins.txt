@@ -1,0 +1,16 @@
+configuration-as-code
+workflow-aggregator
+git
+github
+docker-workflow
+docker-plugin
+junit
+coverage
+pipeline-stage-view
+timestamper
+ansicolor
+credentials
+credentials-binding
+job-dsl
+ws-cleanup
+matrix-auth

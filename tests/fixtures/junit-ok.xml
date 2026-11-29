@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites tests="10" failures="0" errors="0" skipped="1">
+  <testsuite name="tests" tests="10" failures="0" errors="0" skipped="1" time="0.4">
+    <testcase classname="tests.test_grades" name="test_simple_average" time="0.01"/>
+  </testsuite>
+</testsuites>

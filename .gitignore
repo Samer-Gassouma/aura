@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Reports produced by the pipeline (keep fixtures under tests/)
+reports/
+*.log
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets — never commit Jenkins unlock passwords or registry creds
+jenkins/secrets/
+.env
+.env.local

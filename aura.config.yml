@@ -1,0 +1,40 @@
+# aura. scorecard — planning assumption (est.)
+# Weights and thresholds used by scripts/aura_score.py and the Jenkins
+# "aura. score" stage. They are a course-planning choice, not measured
+# production values. See docs/SCORECARD.md.
+
+version: 1
+
+weights:
+  tests: 0.35        # share of tests that passed
+  coverage: 0.25     # line coverage
+  image_size: 0.20   # how heavy the image is vs a target
+  vulns: 0.20        # Trivy findings
+
+# Image size score: 100 at or under target_mb, then linear decay
+# down to 0 at target_mb + grace_mb.
+image:
+  target_mb: 180
+  grace_mb: 80
+
+# Vuln score starts at 100 and subtracts the penalties below.
+# Floor is 0. A critical finding does not auto-fail the gate by itself
+# unless fail_on_critical is true; the score drop usually does the work.
+vulns:
+  penalty:
+    critical: 40
+    high: 15
+    medium: 5
+    low: 1
+    unknown: 1
+  fail_on_critical: false
+
+# First deploy: if no baseline exists, the build passes and the score
+# becomes the baseline (see scores/last_release.json).
+first_deploy: accept
+
+# Manual override: set AURA_OVERRIDE=1 (or pass --override) to ship even
+# if the score is worse. The new score is still recorded, with a flag.
+gate:
+  mode: fail_if_worse   # fail_if_worse | warn
+  # Equal scores pass. Only a drop fails.

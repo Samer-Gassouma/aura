@@ -1,0 +1,15 @@
+.venv
+__pycache__
+.pytest_cache
+.coverage
+coverage.xml
+htmlcov
+reports
+.git
+.github
+docs
+jenkins
+monitoring
+tests
+*.md
+scores

@@ -1,0 +1,53 @@
+# Jenkins Configuration as Code for a local aura. controller + docker agent.
+# This is a course setup, not a hardened production Jenkins.
+jenkins:
+  systemMessage: "aura. — Don't lose the aura. Local Jenkins for the Horizon CI/CD project."
+  numExecutors: 0
+  securityRealm:
+    local:
+      allowsSignup: false
+      users:
+        - id: ${JENKINS_ADMIN_ID:-admin}
+          password: ${JENKINS_ADMIN_PASSWORD:-aura}
+  authorizationStrategy:
+    loggedInUsersCanDoAnything:
+      allowAnonymousRead: false
+  labelString: "controller"
+  remotingSecurity:
+    enabled: true
+  nodes:
+    - permanent:
+        name: "docker-agent"
+        labelString: "docker"
+        numExecutors: 2
+        remoteFS: "/home/jenkins/agent"
+        retentionStrategy: "always"
+        launcher:
+          inbound:
+            workDirSettings:
+              disabled: false
+              failIfWorkDirIsMissing: false
+              workDirPath: "/home/jenkins/agent"
+
+unclassified:
+  location:
+    url: http://localhost:8080/
+    adminAddress: samer.samm12@gmail.com
+  timestamper:
+    allPipelines: true
+
+jobs:
+  - script: >
+      pipelineJob('aura') {
+        definition {
+          cpsScm {
+            scm {
+              git {
+                remote { url('https://github.com/Samer-Gassouma/aura.git') }
+                branches('*/main')
+              }
+            }
+            scriptPath('Jenkinsfile')
+          }
+        }
+      }

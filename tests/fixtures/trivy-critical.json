@@ -1,0 +1,11 @@
+{
+  "Results": [
+    {
+      "Target": "aura-api",
+      "Vulnerabilities": [
+        {"VulnerabilityID": "CVE-TEST-1", "Severity": "CRITICAL"},
+        {"VulnerabilityID": "CVE-TEST-2", "Severity": "HIGH"}
+      ]
+    }
+  ]
+}

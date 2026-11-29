@@ -1,0 +1,36 @@
+# Optional helper so the public repo shows a green check before Jenkins is up.
+# Jenkins remains the course CI (see Jenkinsfile).
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements-dev.txt
+      - name: Test
+        run: pytest --cov=app --cov=scorecard --cov-report=term --cov-report=xml:coverage.xml --junitxml=reports/junit.xml
+      - name: Scorer (first deploy, no image)
+        run: |
+          python scripts/aura_score.py \
+            --junit reports/junit.xml \
+            --coverage coverage.xml \
+            --image-size-bytes $((150*1024*1024)) \
+            --out reports/aura_score.json
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            reports/
+            coverage.xml

@@ -1,5 +1,5 @@
 // aura. — declarative pipeline
-// Checkout → Build & test → Docker image → Trivy → aura. score → Push → Deploy → Health / freeze
+// Checkout → Build & test → Docker image → Trivy → aura. score → Deploy → Health → Push / freeze
 // Agents must have the label `docker` and a Docker CLI pointed at the engine (DOCKER_HOST).
 
 pipeline {
@@ -11,6 +11,7 @@ pipeline {
     timeout(time: 45, unit: 'MINUTES')
     buildDiscarder(logRotator(numToKeepStr: '20'))
     copyArtifactPermission('aura*')
+    disableConcurrentBuilds()
   }
 
   environment {
@@ -124,6 +125,28 @@ pipeline {
       }
     }
 
+    stage('Deploy') {
+      when {
+        anyOf { branch 'main'; branch 'master' }
+      }
+      steps {
+        sh '''
+          set -euo pipefail
+          export AURA_IMAGE=${LOCAL_IMAGE}
+          docker compose -f docker-compose.yml up -d --build --force-recreate app
+        '''
+      }
+    }
+
+    stage('Health check') {
+      when {
+        anyOf { branch 'main'; branch 'master' }
+      }
+      steps {
+        sh 'bash scripts/healthcheck.sh'
+      }
+    }
+
     stage('Push to registry') {
       when {
         allOf {
@@ -143,28 +166,6 @@ pipeline {
             docker logout
           '''
         }
-      }
-    }
-
-    stage('Deploy') {
-      when {
-        anyOf { branch 'main'; branch 'master' }
-      }
-      steps {
-        sh '''
-          set -euo pipefail
-          export AURA_IMAGE=${LOCAL_IMAGE}
-          docker compose -f docker-compose.yml up -d --build app
-        '''
-      }
-    }
-
-    stage('Health check') {
-      when {
-        anyOf { branch 'main'; branch 'master' }
-      }
-      steps {
-        sh 'bash scripts/healthcheck.sh'
       }
     }
   }

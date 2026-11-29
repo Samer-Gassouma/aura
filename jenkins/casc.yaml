@@ -1,5 +1,8 @@
 # Jenkins Configuration as Code for a local aura. controller + docker agent.
 # This is a course setup, not a hardened production Jenkins.
+# Docker Hub credentials are injected at runtime from env (DOCKERHUB_USERNAME /
+# DOCKERHUB_TOKEN) into the credential id `dockerhub`. Those values are not
+# stored in this file.
 jenkins:
   systemMessage: "aura. — Don't lose the aura. Local Jenkins for the Horizon CI/CD project."
   numExecutors: 0
@@ -29,6 +32,17 @@ jenkins:
               failIfWorkDirIsMissing: false
               workDirPath: "/home/jenkins/agent"
 
+credentials:
+  system:
+    domainCredentials:
+      - credentials:
+          - usernamePassword:
+              scope: GLOBAL
+              id: "dockerhub"
+              description: "Docker Hub — samer2409/aura"
+              username: "${DOCKERHUB_USERNAME}"
+              password: "${DOCKERHUB_TOKEN}"
+
 unclassified:
   location:
     url: http://localhost:8080/
@@ -38,16 +52,21 @@ unclassified:
 
 jobs:
   - script: >
-      pipelineJob('aura') {
-        definition {
-          cpsScm {
-            scm {
-              git {
-                remote { url('https://github.com/Samer-Gassouma/aura.git') }
-                branches('*/main')
-              }
-            }
+      multibranchPipelineJob('aura') {
+        displayName('aura.')
+        branchSources {
+          git {
+            id('aura-git')
+            remote('https://github.com/Samer-Gassouma/aura.git')
+            includes('*')
+          }
+        }
+        factory {
+          workflowBranchProjectFactory {
             scriptPath('Jenkinsfile')
           }
+        }
+        orphanedItemStrategy {
+          discardOldItems { numToKeep(10) }
         }
       }

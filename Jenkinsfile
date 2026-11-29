@@ -1,6 +1,6 @@
 // aura. — declarative pipeline
 // Checkout → Build & test → Docker image → Trivy → aura. score → Push → Deploy → Health / freeze
-// Agents must have the label `docker` and a working Docker CLI.
+// Agents must have the label `docker` and a Docker CLI pointed at the engine (DOCKER_HOST).
 
 pipeline {
   agent { label 'docker' }
@@ -10,26 +10,41 @@ pipeline {
     ansiColor('xterm')
     timeout(time: 45, unit: 'MINUTES')
     buildDiscarder(logRotator(numToKeepStr: '20'))
+    copyArtifactPermission('aura*')
   }
 
   environment {
     APP_NAME        = 'aura-api'
-    REGISTRY        = "${env.AURA_REGISTRY ?: 'localhost:5000'}"
-    IMAGE_TAG       = "${env.BRANCH_NAME ?: 'main'}-${env.BUILD_NUMBER}"
-    IMAGE           = "${REGISTRY}/${APP_NAME}:${IMAGE_TAG}"
+    IMAGE_REPO      = 'samer2409/aura'
+    IMAGE_TAG       = "${env.BUILD_NUMBER}"
     LOCAL_IMAGE     = "${APP_NAME}:${IMAGE_TAG}"
     BASELINE        = 'scores/last_release.json'
     REPORTS         = 'reports'
-    // Set AURA_OVERRIDE=1 on a specific build to ship a worse score (manual override).
-    // Set AURA_FREEZE=1 to hold the line after a bad runtime signal.
+    // AURA_OVERRIDE=1 ships a worse score (manual override).
+    // AURA_FREEZE=1 holds the line after a bad runtime signal.
   }
 
   stages {
     stage('Checkout') {
       steps {
         checkout scm
-        sh 'mkdir -p ${REPORTS}'
+        sh 'mkdir -p ${REPORTS} scores'
         sh 'git rev-parse --short HEAD | tee ${REPORTS}/revision.txt'
+        script {
+          if (!fileExists('scores/last_release.json')) {
+            for (job in ['aura/main', 'aura']) {
+              try {
+                copyArtifacts projectName: job, selector: lastSuccessful(), optional: true, filter: 'scores/last_release.json', target: '.', flatten: false
+                if (fileExists('scores/last_release.json')) {
+                  echo "Copied baseline from ${job}"
+                  break
+                }
+              } catch (Exception e) {
+                echo "No artifact from ${job}: ${e.message}"
+              }
+            }
+          }
+        }
       }
     }
 
@@ -56,7 +71,7 @@ pipeline {
       steps {
         sh '''
           set -euo pipefail
-          docker build -t ${LOCAL_IMAGE} -t ${IMAGE} .
+          docker build -t ${LOCAL_IMAGE} -t ${IMAGE_REPO}:${IMAGE_TAG} -t ${IMAGE_REPO}:latest .
           docker image inspect ${LOCAL_IMAGE} --format '{{.Size}}' | tee ${REPORTS}/image_size.txt
         '''
       }
@@ -113,15 +128,21 @@ pipeline {
       when {
         allOf {
           anyOf { branch 'main'; branch 'master' }
-          expression { return env.AURA_PUSH == '1' }
+          expression { currentBuild.currentResult == null || currentBuild.currentResult == 'SUCCESS' }
         }
       }
       steps {
-        sh '''
-          set -euo pipefail
-          echo "Pushing ${IMAGE}"
-          docker push ${IMAGE}
-        '''
+        withCredentials([usernamePassword(credentialsId: 'dockerhub', usernameVariable: 'DOCKERHUB_USERNAME', passwordVariable: 'DOCKERHUB_TOKEN')]) {
+          sh '''
+            set -euo pipefail
+            echo "$DOCKERHUB_TOKEN" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+            docker tag ${LOCAL_IMAGE} ${IMAGE_REPO}:${IMAGE_TAG}
+            docker tag ${LOCAL_IMAGE} ${IMAGE_REPO}:latest
+            docker push ${IMAGE_REPO}:${IMAGE_TAG}
+            docker push ${IMAGE_REPO}:latest
+            docker logout
+          '''
+        }
       }
     }
 
@@ -169,7 +190,7 @@ pipeline {
       archiveArtifacts artifacts: 'scores/last_release.json', allowEmptyArchive: true
     }
     unsuccessful {
-      echo 'aura. freeze: this build does not become the last ship. Baseline is left unchanged.'
+      echo 'aura. freeze: this build does not become the last ship. Baseline is left unchanged. Image is not pushed.'
       sh '''
         if [ "${AURA_ROLLBACK:-}" = "1" ]; then
           docker compose -f docker-compose.yml ps || true

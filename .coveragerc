@@ -1,0 +1,7 @@
+[run]
+source = app,scorecard
+omit =
+    */tests/*
+
+[report]
+show_missing = True

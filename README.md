@@ -78,7 +78,7 @@ The `Jenkinsfile` is declarative and expects an agent labelled `docker`:
 3. **Docker image** — build, record size
 4. **Trivy scan** — JSON report (does not fail the job by itself)
 5. **aura. score** — compares this build to `scores/last_release.json` and **fails if the aura dropped**
-6. **Push to registry** — only on `main` when `AURA_PUSH=1`
+6. **Push to registry** — on `main` only, after the gate passes, as `samer2409/aura:<build-number>` and `:latest` (Jenkins credential `dockerhub`)
 7. **Deploy** — `docker compose` of the app, on `main`, only if the gate passed
 8. **Health check** — `/health`, or freeze (`AURA_FREEZE=1`) and do not promote the baseline
 

@@ -1,5 +1,8 @@
 configuration-as-code
 workflow-aggregator
+workflow-multibranch
+branch-api
+cloudbees-folder
 git
 github
 docker-workflow
@@ -7,6 +10,7 @@ docker-plugin
 junit
 coverage
 pipeline-stage-view
+blueocean
 timestamper
 ansicolor
 credentials
@@ -14,3 +18,4 @@ credentials-binding
 job-dsl
 ws-cleanup
 matrix-auth
+copyartifact

@@ -1,22 +1,27 @@
 # Local Jenkins controller + inbound agent with the `docker` label.
-# First boot: docker compose -f jenkins/docker-compose.yml up -d
-# Admin credentials come from JENKINS_ADMIN_ID / JENKINS_ADMIN_PASSWORD
-# (defaults: admin / aura). Change them before exposing the port.
 #
-# The agent needs a JNLP secret from the controller after the first boot.
-# 1. Open http://localhost:8080 and sign in.
-# 2. Manage Jenkins → Nodes → docker-agent → copy the secret.
-# 3. Put it in jenkins/agent.secret (not committed) or export JENKINS_SECRET.
-# 4. Restart the agent: docker compose -f jenkins/docker-compose.yml up -d agent
+#   DOCKER_HOST=tcp://127.0.0.1:2375 \
+#     docker compose --env-file <dockerhub.env> -f jenkins/docker-compose.yml up -d --build
 #
-# The agent image bind-mounts the host Docker socket so it can build images
-# (the usual "docker.sock" course pattern — understand the privilege it grants).
+# Admin credentials: JENKINS_ADMIN_ID / JENKINS_ADMIN_PASSWORD (defaults admin / aura).
+# Lab-only — do not expose port 8080 to the internet with these defaults.
+#
+# The agent talks to the host Docker engine over tcp://172.17.0.1:2375
+# (no /var/run/docker.sock required). The inbound JNLP secret is fetched
+# automatically from the controller on boot.
+#
+# Docker Hub: pass DOCKERHUB_USERNAME and DOCKERHUB_TOKEN in the environment
+# (or an --env-file that you do not commit). JCasC creates the `dockerhub`
+# username/password credential. Never commit the token.
 
 name: aura-jenkins
 
 services:
   jenkins:
-    image: jenkins/jenkins:2.528.2-lts-jdk21
+    build:
+      context: .
+      dockerfile: controller.Dockerfile
+    image: aura-jenkins-controller:local
     ports:
       - "8080:8080"
       - "50000:50000"
@@ -25,49 +30,32 @@ services:
       JAVA_OPTS: "-Djenkins.install.runSetupWizard=false"
       JENKINS_ADMIN_ID: ${JENKINS_ADMIN_ID:-admin}
       JENKINS_ADMIN_PASSWORD: ${JENKINS_ADMIN_PASSWORD:-aura}
+      DOCKERHUB_USERNAME: ${DOCKERHUB_USERNAME:-}
+      DOCKERHUB_TOKEN: ${DOCKERHUB_TOKEN:-}
     volumes:
       - jenkins_home:/var/jenkins_home
       - ./casc.yaml:/var/jenkins_home/casc.yaml:ro
-      - ./plugins.txt:/usr/share/jenkins/ref/plugins.txt:ro
     restart: unless-stopped
-    # Install plugins listed in plugins.txt on first boot
-    entrypoint: ["/bin/bash", "-c", "jenkins-plugin-cli --plugin-file /usr/share/jenkins/ref/plugins.txt && exec /usr/local/bin/jenkins.sh"]
 
   agent:
-    image: jenkins/inbound-agent:3327.v868139a_d00e0-6-jdk21
+    build:
+      context: .
+      dockerfile: agent.Dockerfile
+    image: aura-jenkins-agent:local
     depends_on:
       - jenkins
     environment:
       JENKINS_URL: http://jenkins:8080
       JENKINS_AGENT_NAME: docker-agent
-      JENKINS_SECRET: ${JENKINS_SECRET:-changeme}
       JENKINS_WEB_SOCKET: "true"
-    user: root
+      JENKINS_ADMIN_ID: ${JENKINS_ADMIN_ID:-admin}
+      JENKINS_ADMIN_PASSWORD: ${JENKINS_ADMIN_PASSWORD:-aura}
+      DOCKER_HOST: tcp://172.17.0.1:2375
+      AURA_HEALTH_URL: http://172.17.0.1:8000/health
     volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
       - agent_workdir:/home/jenkins/agent
-    # docker CLI so the `docker` label can build and compose
-    entrypoint: ["/bin/bash", "-c"]
-    command:
-      - |
-        set -e
-        if ! command -v docker >/dev/null; then
-          apt-get update && apt-get install -y --no-install-recommends docker.io python3 python3-venv python3-pip curl ca-certificates
-        fi
-        exec /usr/local/bin/jenkins-agent
     restart: unless-stopped
-
-  # Optional local registry used when AURA_PUSH=1
-  registry:
-    image: registry:2.8.3
-    ports:
-      - "5000:5000"
-    volumes:
-      - registry_data:/var/lib/registry
-    restart: unless-stopped
-    profiles: ["registry"]
 
 volumes:
   jenkins_home:
   agent_workdir:
-  registry_data:

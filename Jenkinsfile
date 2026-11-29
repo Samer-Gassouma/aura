@@ -82,12 +82,22 @@ pipeline {
       steps {
         sh '''
           set -euo pipefail
-          if command -v trivy >/dev/null 2>&1; then
-            trivy image --format json --output ${REPORTS}/trivy.json --severity CRITICAL,HIGH,MEDIUM,LOW ${LOCAL_IMAGE} || true
-          else
-            echo '{"Results":[]}' > ${REPORTS}/trivy.json
-            echo "WARN: trivy not installed on this agent; recording an empty report."
+          if ! command -v trivy >/dev/null 2>&1; then
+            echo "ERROR: trivy is required on the docker agent. Refusing to score an empty report as zero vulnerabilities."
+            exit 1
           fi
+          # Isolate the cache so two builds cannot corrupt the advisory DB.
+          export TRIVY_CACHE_DIR="${WORKSPACE}/.trivy-cache-${BUILD_NUMBER}"
+          mkdir -p "$TRIVY_CACHE_DIR"
+          set +e
+          trivy image --format json --output ${REPORTS}/trivy.json --severity CRITICAL,HIGH,MEDIUM,LOW ${LOCAL_IMAGE}
+          rc=$?
+          set -e
+          if [ "$rc" -ne 0 ] || [ ! -s ${REPORTS}/trivy.json ]; then
+            echo "ERROR: trivy exited $rc or wrote an empty report. The job fails instead of scoring vulns as 100."
+            exit 1
+          fi
+          python3 -c "import json,sys; json.load(open(sys.argv[1]))" ${REPORTS}/trivy.json
         '''
       }
       post {

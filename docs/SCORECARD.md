@@ -13,6 +13,8 @@ not because they were fitted on a production history.
 | Image size | `docker image inspect --format '{{.Size}}'` | 100 at or under `image.target_mb` (180). Linear decay to 0 at target + `grace_mb` (80). |
 | Vulns | Trivy JSON | Start at 100; subtract `critical×40 + high×15 + medium×5 + low×1`. Floor 0. |
 
+A missing or crashed Trivy run must not be scored as zero findings (that would give a perfect 100 and become an unfair last-ship). The Jenkins Trivy stage fails the job if the report is empty or invalid.
+
 ## Formula
 
 ```
